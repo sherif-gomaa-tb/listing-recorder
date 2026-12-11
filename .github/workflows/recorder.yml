@@ -23,5 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: git identity for the data commits
+        run: |
+          git config --global user.name "listing-recorder"
+          git config --global user.email "listing-recorder@users.noreply.github.com"
       - name: run recorder
         run: python recorder.py --minutes 350
