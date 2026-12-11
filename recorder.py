@@ -415,21 +415,97 @@ def public_state(state):
     return out
 
 
+def _git(args, timeout=180):
+    return subprocess.run(["git"] + args, cwd=ROOT, capture_output=True, timeout=timeout)
+
+
+def _line_union(rel, ltext):
+    """Write remote copy of a jsonl file unioned with the local rows, none lost."""
+    path = os.path.join(ROOT, rel)
+    rtext = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+    seen, out = set(), []
+    for line in rtext.splitlines() + ltext.splitlines():
+        if line.strip() and line not in seen:
+            seen.add(line)
+            out.append(line)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(out) + ("\n" if out else ""))
+
+
+def _merge_states(remote_state, local_state):
+    merged = {"events": {}, "pairs_digest": (local_state.get("pairs_digest")
+                                            or remote_state.get("pairs_digest") or {})}
+    for src in (remote_state.get("events") or {}, local_state.get("events") or {}):
+        for tk, e in src.items():
+            cur = merged["events"].get(tk)
+            if cur is None:
+                merged["events"][tk] = dict(e)
+                continue
+            if e.get("first_seen") and (not cur.get("first_seen")
+                                        or e["first_seen"] < cur["first_seen"]):
+                cur["first_seen"] = e["first_seen"]
+            if e.get("ann_ts") and (not cur.get("ann_ts") or e["ann_ts"] < cur["ann_ts"]):
+                cur["ann_ts"] = e["ann_ts"]
+            ids = {a.get("id") for a in cur.get("anns") or []}
+            for a in e.get("anns") or []:
+                if a.get("id") not in ids:
+                    cur.setdefault("anns", []).append(a)
+                    ids.add(a.get("id"))
+            ft = cur.get("first_tradable") or {}
+            cur["first_tradable"] = ft
+            for v, ts in (e.get("first_tradable") or {}).items():
+                if v not in ft or str(ts) < str(ft[v]):
+                    ft[v] = ts
+            if cur.get("status") != "watching" and e.get("status") == "watching":
+                cur["status"] = "watching"
+    return merged
+
+
+def _resync(msg):
+    """Rebuild on origin/main, re-applying local data by union so no row is lost."""
+    _git(["rebase", "--abort"], timeout=60)
+    _git(["merge", "--abort"], timeout=60)
+    rels = ["data/gaps.jsonl"]
+    if os.path.isdir(SAMPLES):
+        rels += ["data/samples/" + f for f in sorted(os.listdir(SAMPLES))
+                 if f.endswith(".jsonl")]
+    saved = {}
+    for rel in rels:
+        p = os.path.join(ROOT, rel)
+        saved[rel] = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    local_state = load(EVENTS_PATH, {"events": {}, "pairs": {}}) or {}
+    if _git(["reset", "--hard", "origin/main"], timeout=120).returncode != 0:
+        return False
+    for rel in rels:
+        _line_union(rel, saved[rel])
+    remote_state = load(EVENTS_PATH, {"events": {}, "pairs": {}}) or {}
+    dump(EVENTS_PATH, public_state(_merge_states(remote_state, local_state)))
+    _git(["add", "-A"], timeout=120)
+    _git(["commit", "-m", msg + " (resync)"], timeout=120)
+    return True
+
+
 def git_commit(msg):
     try:
+        _git(["rebase", "--abort"], timeout=60)
+        _git(["merge", "--abort"], timeout=60)
         subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True,
                        capture_output=True, timeout=120)
-        r = subprocess.run(["git", "commit", "-m", msg], cwd=ROOT,
-                           capture_output=True, timeout=120)
-        if r.returncode != 0:
-            return
+        subprocess.run(["git", "commit", "-m", msg], cwd=ROOT,
+                       capture_output=True, timeout=120)
         for _ in range(3):
-            p = subprocess.run(["git", "push"], cwd=ROOT, capture_output=True, timeout=180)
+            _git(["fetch", "origin", "main"], timeout=120)
+            if _git(["rebase", "origin/main"], timeout=180).returncode != 0:
+                if not _resync(msg):
+                    time.sleep(3)
+                    continue
+            p = _git(["push", "origin", "HEAD:main"], timeout=180)
             if p.returncode == 0:
                 return
-            subprocess.run(["git", "pull", "--rebase", "--autostash"], cwd=ROOT,
-                           capture_output=True, timeout=180)
+            note_gap("git-push", p.stderr.decode("utf-8", "replace")[-300:])
             time.sleep(3)
+        note_gap("git-push", "gave up after 3 attempts")
     except Exception as e:  # noqa: BLE001
         note_gap("git", e)
 
