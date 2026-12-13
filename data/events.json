@@ -64,6 +64,22 @@
    "status": "closed",
    "ticker": "MON"
   },
+  "PHELIX": {
+   "ann_ts": 1797145260,
+   "anns": [
+    {
+     "id": "kucoin:366821",
+     "title": "World Premiere: Openhelix (PHELIX) Listed on KuCoin",
+     "ts": 1797145260,
+     "url": "https://www.kucoin.com/announcement/en-world-premiere-openhelix-phelix-listed-on-kucoin?lang=en_US",
+     "venue": "kucoin"
+    }
+   ],
+   "first_seen": "2026-12-13T07:09:41Z",
+   "first_tradable": {},
+   "status": "watching",
+   "ticker": "PHELIX"
+  },
   "PREDICT": {
    "ann_ts": 1796957100,
    "anns": [
