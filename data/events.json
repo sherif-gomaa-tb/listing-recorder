@@ -93,7 +93,9 @@
     }
    ],
    "first_seen": "2026-12-13T07:09:41Z",
-   "first_tradable": {},
+   "first_tradable": {
+    "kucoin": "2026-12-14T08:17:10Z"
+   },
    "status": "watching",
    "ticker": "PHELIX"
   },
