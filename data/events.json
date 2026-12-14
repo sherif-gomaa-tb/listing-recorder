@@ -1,5 +1,22 @@
 {
  "events": {
+  "AGENC": {
+   "ann_ts": 1797217441,
+   "anns": [
+    {
+     "id": "pair_new:AGENC",
+     "title": "new spot pair on mexc",
+     "ts": 1797217441,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-14T03:04:01Z",
+   "first_tradable": {
+    "mexc": "2026-12-14T03:04:01Z"
+   },
+   "status": "watching",
+   "ticker": "AGENC"
+  },
   "GAIB": {
    "ann_ts": 1795750680,
    "anns": [
@@ -2583,6 +2600,7 @@
    "AERO",
    "AEVO",
    "AFC",
+   "AGENC",
    "AGI",
    "AGLD",
    "AGON",
