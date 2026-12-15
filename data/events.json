@@ -81,6 +81,23 @@
    "status": "closed",
    "ticker": "MON"
   },
+  "NANA": {
+   "ann_ts": 1797314921,
+   "anns": [
+    {
+     "id": "pair_new:NANA",
+     "title": "new spot pair on mexc",
+     "ts": 1797314921,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-15T06:08:41Z",
+   "first_tradable": {
+    "mexc": "2026-12-15T06:08:41Z"
+   },
+   "status": "watching",
+   "ticker": "NANA"
+  },
   "PHELIX": {
    "ann_ts": 1797145260,
    "anns": [
@@ -3273,6 +3290,7 @@
    "MYST",
    "MYX",
    "NAKA",
+   "NANA",
    "NAORIS",
    "NAP",
    "NATIX",
