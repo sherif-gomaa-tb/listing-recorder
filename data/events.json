@@ -33,6 +33,23 @@
    "status": "closed",
    "ticker": "GAIB"
   },
+  "HODL": {
+   "ann_ts": 1797320321,
+   "anns": [
+    {
+     "id": "pair_new:HODL",
+     "title": "new spot pair on mexc",
+     "ts": 1797320321,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-15T07:38:41Z",
+   "first_tradable": {
+    "mexc": "2026-12-15T07:38:41Z"
+   },
+   "status": "watching",
+   "ticker": "HODL"
+  },
   "INFI": {
    "ann_ts": 1794909600,
    "anns": [
@@ -3089,6 +3106,7 @@
    "HMND",
    "HMSTR",
    "HNT",
+   "HODL",
    "HOLO",
    "HOME",
    "HOODON",
