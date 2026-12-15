@@ -45,7 +45,11 @@
     }
    ],
    "first_seen": "2026-12-15T09:42:41Z",
-   "first_tradable": {},
+   "first_tradable": {
+    "bitget": "2026-12-15T12:02:44Z",
+    "gate": "2026-12-15T12:02:44Z",
+    "kucoin": "2026-12-15T12:02:44Z"
+   },
    "status": "watching",
    "ticker": "GEN"
   },
@@ -1326,6 +1330,7 @@
    "GATA",
    "GEG",
    "GEMS",
+   "GEN",
    "GENIUS",
    "GENIUS3L",
    "GENIUS3S",
