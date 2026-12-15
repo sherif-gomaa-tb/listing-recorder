@@ -33,6 +33,22 @@
    "status": "closed",
    "ticker": "GAIB"
   },
+  "GEN": {
+   "ann_ts": 1797327540,
+   "anns": [
+    {
+     "id": "kucoin:367028",
+     "title": "World Premiere: GenLayer (GEN) Listed on KuCoin",
+     "ts": 1797327540,
+     "url": "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1?lang=en_US",
+     "venue": "kucoin"
+    }
+   ],
+   "first_seen": "2026-12-15T09:42:41Z",
+   "first_tradable": {},
+   "status": "watching",
+   "ticker": "GEN"
+  },
   "HODL": {
    "ann_ts": 1797320321,
    "anns": [
