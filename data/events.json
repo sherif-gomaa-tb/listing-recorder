@@ -17,6 +17,23 @@
    "status": "watching",
    "ticker": "AGENC"
   },
+  "BROK": {
+   "ann_ts": 1797339764,
+   "anns": [
+    {
+     "id": "pair_new:BROK",
+     "title": "new spot pair on mexc",
+     "ts": 1797339764,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-15T13:02:44Z",
+   "first_tradable": {
+    "mexc": "2026-12-15T13:02:44Z"
+   },
+   "status": "watching",
+   "ticker": "BROK"
+  },
   "GAIB": {
    "ann_ts": 1795750680,
    "anns": [
@@ -2832,6 +2849,7 @@
    "BRN",
    "BROCCOLI",
    "BROCCOLIF3B",
+   "BROK",
    "BSB",
    "BSV",
    "BTC",
