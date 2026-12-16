@@ -1564,3 +1564,6 @@
 {"ts":"2026-12-16T23:05:57Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-16T23:15:55Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-16T23:15:58Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-16T23:25:55Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-16T23:26:34Z","source":"ann:okx","error":"HTTP Error 504: Gateway Timeout"}
+{"ts":"2026-12-16T23:26:37Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
