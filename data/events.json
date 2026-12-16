@@ -1,5 +1,22 @@
 {
  "events": {
+  "ADA5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:ADA5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "ADA5L"
+  },
   "AGENC": {
    "ann_ts": 1797217441,
    "anns": [
@@ -16,6 +33,23 @@
    },
    "status": "watching",
    "ticker": "AGENC"
+  },
+  "BNB5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:BNB5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "BNB5L"
   },
   "BROK": {
    "ann_ts": 1797339764,
@@ -34,6 +68,108 @@
    "status": "watching",
    "ticker": "BROK"
   },
+  "BSV5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:BSV5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "BSV5L"
+  },
+  "CHIP3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:CHIP3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "CHIP3L"
+  },
+  "CRV3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:CRV3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "CRV3L"
+  },
+  "ETH5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:ETH5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "ETH5L"
+  },
+  "FIL3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:FIL3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "FIL3L"
+  },
+  "FIL5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:FIL5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "FIL5L"
+  },
   "GAIB": {
    "ann_ts": 1795750680,
    "anns": [
@@ -49,6 +185,23 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "GAIB"
+  },
+  "GALA5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:GALA5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "GALA5L"
   },
   "GEN": {
    "ann_ts": 1797327540,
@@ -70,6 +223,23 @@
    "status": "watching",
    "ticker": "GEN"
   },
+  "H3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:H3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "H3L"
+  },
   "HODL": {
    "ann_ts": 1797320321,
    "anns": [
@@ -86,6 +256,23 @@
    },
    "status": "watching",
    "ticker": "HODL"
+  },
+  "ICP3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:ICP3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "ICP3L"
   },
   "INFI": {
    "ann_ts": 1794909600,
@@ -118,6 +305,23 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "KNTQ"
+  },
+  "LAB3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:LAB3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "LAB3L"
   },
   "MON": {
    "ann_ts": 1796194375,
@@ -207,6 +411,57 @@
    "status": "closed",
    "ticker": "PWT"
   },
+  "SKYAI3S": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:SKYAI3S",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "SKYAI3S"
+  },
+  "SNDK5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:SNDK5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "SNDK5L"
+  },
+  "SOL5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:SOL5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "SOL5L"
+  },
   "STRN": {
    "ann_ts": 1796789100,
    "anns": [
@@ -248,6 +503,57 @@
    "status": "closed",
    "ticker": "TAKE"
   },
+  "TOSHI3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:TOSHI3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "TOSHI3L"
+  },
+  "UB3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:UB3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "UB3L"
+  },
+  "UNI5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:UNI5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "UNI5L"
+  },
   "VERITY": {
    "ann_ts": 1795594620,
    "anns": [
@@ -263,6 +569,40 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "VERITY"
+  },
+  "WIF5L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:WIF5L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "WIF5L"
+  },
+  "WLFI3L": {
+   "ann_ts": 1797410078,
+   "anns": [
+    {
+     "id": "pair_new:WLFI3L",
+     "title": "new spot pair on gate",
+     "ts": 1797410078,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-16T08:34:38Z",
+   "first_tradable": {
+    "gate": "2026-12-16T08:34:38Z"
+   },
+   "status": "watching",
+   "ticker": "WLFI3L"
   }
  },
  "pairs_digest": {
@@ -713,6 +1053,7 @@
    "ADA",
    "ADA3L",
    "ADA3S",
+   "ADA5L",
    "ADA5S",
    "ADAPAD",
    "ADP",
@@ -947,6 +1288,7 @@
    "BNB",
    "BNB3L",
    "BNB3S",
+   "BNB5L",
    "BNB5S",
    "BNC",
    "BNKR",
@@ -983,6 +1325,7 @@
    "BSV",
    "BSV3L",
    "BSV3S",
+   "BSV5L",
    "BSV5S",
    "BTC",
    "BTC3L",
@@ -1052,6 +1395,7 @@
    "CHEX",
    "CHILLGUY",
    "CHIP",
+   "CHIP3L",
    "CHIP3S",
    "CHIRP",
    "CHO",
@@ -1102,6 +1446,7 @@
    "CRTS",
    "CRU",
    "CRV",
+   "CRV3L",
    "CRV3S",
    "CRVUSD",
    "CRWDX",
@@ -1251,6 +1596,7 @@
    "ETH",
    "ETH3L",
    "ETH3S",
+   "ETH5L",
    "ETH5S",
    "ETHFI",
    "ETHFI3L",
@@ -1284,7 +1630,9 @@
    "FHE",
    "FIDA",
    "FIL",
+   "FIL3L",
    "FIL3S",
+   "FIL5L",
    "FIL5S",
    "FIO",
    "FIR",
@@ -1329,6 +1677,7 @@
    "GALA",
    "GALA3L",
    "GALA3S",
+   "GALA5L",
    "GALA5S",
    "GALFAN",
    "GAME2",
@@ -1401,6 +1750,7 @@
    "GWEI",
    "GXE",
    "H",
+   "H3L",
    "H3S",
    "HAEDAL",
    "HAHA",
@@ -1466,6 +1816,7 @@
    "IBMG",
    "ICNT",
    "ICP",
+   "ICP3L",
    "ICP3S",
    "ID",
    "IDEX",
@@ -1564,6 +1915,7 @@
    "L3",
    "LA",
    "LAB",
+   "LAB3L",
    "LAB3S",
    "LABUBU",
    "LADYS",
@@ -2155,6 +2507,7 @@
    "SKYA",
    "SKYAI",
    "SKYAI3L",
+   "SKYAI3S",
    "SLC",
    "SLP",
    "SLRS",
@@ -2168,6 +2521,7 @@
    "SMX",
    "SNDK3L",
    "SNDK3S",
+   "SNDK5L",
    "SNDK5S",
    "SNDKG",
    "SNEK",
@@ -2182,6 +2536,7 @@
    "SOL",
    "SOL3L",
    "SOL3S",
+   "SOL5L",
    "SOL5S",
    "SOLV",
    "SOMI",
@@ -2316,6 +2671,7 @@
    "TOKEN",
    "TOLLY",
    "TOSHI",
+   "TOSHI3L",
    "TOSHI3S",
    "TOWNS",
    "TQQQG",
@@ -2370,6 +2726,7 @@
    "U2U",
    "UAI",
    "UB",
+   "UB3L",
    "UB3S",
    "UDAO",
    "UK1003L",
@@ -2382,6 +2739,7 @@
    "UNI",
    "UNI3L",
    "UNI3S",
+   "UNI5L",
    "UNI5S",
    "UNION",
    "UNIT0",
@@ -2468,6 +2826,7 @@
    "WIF",
    "WIF3L",
    "WIF3S",
+   "WIF5L",
    "WIF5S",
    "WILD",
    "WIN",
@@ -2479,6 +2838,7 @@
    "WLD5L",
    "WLD5S",
    "WLFI",
+   "WLFI3L",
    "WLFI3S",
    "WMTG",
    "WMTX",
