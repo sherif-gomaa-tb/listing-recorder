@@ -374,6 +374,23 @@
    "status": "watching",
    "ticker": "PHELIX"
   },
+  "PINO": {
+   "ann_ts": 1797489242,
+   "anns": [
+    {
+     "id": "pair_new:PINO",
+     "title": "new spot pair on mexc",
+     "ts": 1797489242,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-17T06:34:02Z",
+   "first_tradable": {
+    "mexc": "2026-12-17T06:34:02Z"
+   },
+   "status": "watching",
+   "ticker": "PINO"
+  },
   "PREDICT": {
    "ann_ts": 1796957100,
    "anns": [
@@ -3791,6 +3808,7 @@
    "PIEVERSE",
    "PIG",
    "PIN",
+   "PINO",
    "PIPPIN",
    "PIT",
    "PIVX",
