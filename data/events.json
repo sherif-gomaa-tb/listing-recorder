@@ -391,6 +391,26 @@
    "status": "watching",
    "ticker": "PINO"
   },
+  "POWER": {
+   "ann_ts": 1797567540,
+   "anns": [
+    {
+     "id": "kucoin:368872",
+     "title": "Power Protocol (POWER) Listed on KuCoin",
+     "ts": 1797567540,
+     "url": "https://www.kucoin.com/announcement/en-power-protocol-power-listed-on-kucoin?lang=en_US",
+     "venue": "kucoin"
+    }
+   ],
+   "first_seen": "2026-12-18T04:23:54Z",
+   "first_tradable": {
+    "bitget": "2026-12-18T04:23:57Z",
+    "gate": "2026-12-18T04:23:57Z",
+    "mexc": "2026-12-18T04:23:57Z"
+   },
+   "status": "watching",
+   "ticker": "POWER"
+  },
   "PREDICT": {
    "ann_ts": 1796957100,
    "anns": [
