@@ -2400,3 +2400,6 @@
 {"ts":"2026-12-19T19:16:21Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-19T19:26:18Z","source":"ann:upbit","error":"HTTP Error 400: Bad Request"}
 {"ts":"2026-12-19T19:26:18Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-19T19:36:18Z","source":"ann:upbit","error":"HTTP Error 400: Bad Request"}
+{"ts":"2026-12-19T19:36:18Z","source":"cexready:kraken","error":"source reported not ok or stale"}
+{"ts":"2026-12-19T19:36:18Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
