@@ -2218,3 +2218,5 @@
 {"ts":"2026-12-19T05:22:03Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-19T05:31:56Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-19T05:32:00Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-19T05:41:57Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-19T05:42:00Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
