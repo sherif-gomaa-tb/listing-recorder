@@ -11,6 +11,7 @@ No orders, no funds, no accounts, no API keys. Public data only.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -25,6 +26,8 @@ SAMPLES = os.path.join(DATA, "samples")
 EVENTS_PATH = os.path.join(DATA, "events.json")
 GAPS_PATH = os.path.join(DATA, "gaps.jsonl")
 UA = "listing-recorder/1.0 (read-only public market data)"
+BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 POLL_MIN = 10
 MAX_TRACK_H = 168
@@ -160,8 +163,92 @@ def ann_bybit():
             for a in j["result"]["list"]]
 
 
+UPBIT_LIST = re.compile(r"(market support for|new listing|\uc2e0\uaddc \uc0c1\uc7a5|\uac70\ub798\uc9c0\uc6d0|\uc0c1\uc7a5)", re.I)
+UPBIT_SKIP = re.compile(r"(\uc885\ub8cc|delist|investment warning|\uc720\uc758|caution|"
+                        r"suspension|trading support end)", re.I)
+
+
+def _epoch_from_iso(s):
+    try:
+        return int(datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp())
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def ann_upbit():
+    """Upbit trade notices. Upbit publishes the listing before the market opens,
+    so the announcement time is usually well before the first tradable price."""
+    out = []
+    for page in (1, 2):
+        url = ("https://api-manager.upbit.com/api/v1/announcements?os=web&page=%d"
+               "&per_page=50&category=trade&_=%d" % (page, int(time.time() * 1000)))
+        j = get_json(url, headers={"User-Agent": BROWSER_UA, "Accept": "application/json"})
+        notices = (j.get("data") or {}).get("notices") or []
+        for a in notices:
+            out.append({"venue": "upbit", "id": "upbit:" + str(a.get("id")),
+                        "title": a.get("title") or "",
+                        "ts": _epoch_from_iso(a.get("listed_at") or a.get("first_listed_at")),
+                        "url": "https://upbit.com/service_center/notice?id=%s" % a.get("id")})
+        if len(notices) < 50:
+            break
+    return out
+
+
+def tickers_from_upbit(title):
+    if not UPBIT_LIST.search(title) or UPBIT_SKIP.search(title):
+        return []
+    out = []
+    for m in re.finditer(r"\(([A-Z0-9]{2,12})\)", title):
+        tk = m.group(1)
+        if tk in SKIP_TICKER or tk in out:
+            continue
+        out.append(tk)
+    return out
+
+
+CEXREADY = "https://cexready.com/new-listings/data.json"
+# Venues whose own feed we cannot read (HTX, Kraken) or whose feed buries listings under
+# copy-trading notices (Bitget, whose first page is now almost all copy-trade posts).
+CEX_VENUES = {"htx": "htx", "kraken": "kraken", "bitget": "bitget"}
+
+
+def ann_cexready():
+    """Supplementary free feed that republishes the exchanges' own listing notices with
+    their own announcement time and a link to the original (https://cexready.com).
+
+    Only rows marked method=announcement are used. api-start-time rows carry the trading
+    start and first-seen rows carry the moment a pair appeared, so neither can measure a
+    window between announcement and first price.
+    """
+    j = get_json(CEXREADY, headers={"User-Agent": BROWSER_UA, "Accept": "application/json"})
+    out = []
+    for it in j.get("items") or []:
+        if (it.get("method") or "") != "announcement":
+            continue
+        if (it.get("type") or "").lower() != "spot":
+            continue
+        venue = CEX_VENUES.get((it.get("exchange") or "").lower())
+        if not venue:
+            continue
+        url = it.get("url") or ""
+        tks = [t for t in (it.get("tickers") or []) if t and t not in SKIP_TICKER]
+        out.append({"venue": venue,
+                    "id": "cex:" + hashlib.sha1(url.encode()).hexdigest()[:16],
+                    "title": it.get("title") or "", "ts": _epoch_from_iso(it.get("date")),
+                    "url": url, "tickers": tks})
+    for name, s in (j.get("sources") or {}).items():
+        if s.get("ok") is False:
+            note_gap("cexready:" + str(name), "source reported not ok or stale")
+    return out
+
+
+# Bybit is deliberately absent: its API answers 403 "the Amazon CloudFront distribution is
+# configured to block access from your country" on GitHub's US runners, so it can never be
+# read here. It is left out instead of writing a gap row every ten minutes.
 ANNOUNCERS = {"okx": ann_okx, "kucoin": ann_kucoin, "bitget": ann_bitget,
-              "binance": ann_binance, "bybit": ann_bybit}
+              "binance": ann_binance, "upbit": ann_upbit, "cexready": ann_cexready}
+
+VENUE_TICKERS = {"upbit": tickers_from_upbit}
 
 
 def tickers_from(title):
@@ -233,9 +320,31 @@ def pairs_bybit():
             if r["quoteCoin"] == "USDT" and r.get("status") == "Trading"}
 
 
+def pairs_upbit():
+    j = get_json("https://api.upbit.com/v1/market/all")
+    pref = {"USDT": 0, "KRW": 1, "BTC": 2}
+    best = {}
+    for r in j:
+        m = r.get("market") or ""
+        if "-" not in m:
+            continue
+        quote, base = m.split("-", 1)
+        if quote not in pref:
+            continue
+        if base not in best or pref[quote] < best[base][0]:
+            best[base] = (pref[quote], m)
+    return {b: v[1] for b, v in best.items()}
+
+
+def pairs_htx():
+    j = get_json("https://api.huobi.pro/v1/common/symbols")
+    return {r["base-currency"].upper(): r["symbol"] for r in j.get("data", [])
+            if r.get("quote-currency") == "usdt" and r.get("state") == "online"}
+
+
 PAIRS = {"okx": pairs_okx, "binance": pairs_binance, "kucoin": pairs_kucoin,
          "bitget": pairs_bitget, "gate": pairs_gate, "mexc": pairs_mexc,
-         "coinbase": pairs_coinbase, "bybit": pairs_bybit}
+         "coinbase": pairs_coinbase, "upbit": pairs_upbit, "htx": pairs_htx}
 
 DIFF_ONLY = {"gate", "mexc", "coinbase"}
 
@@ -296,9 +405,22 @@ def book_bybit(sym):
     return d["b"], d["a"]
 
 
+def book_upbit(sym):
+    d = get_json("https://api.upbit.com/v1/orderbook?markets=%s" % sym)[0]
+    units = d.get("orderbook_units") or []
+    bids = [[u["bid_price"], u["bid_size"]] for u in units]
+    asks = [[u["ask_price"], u["ask_size"]] for u in units]
+    return bids, asks
+
+
+def book_htx(sym):
+    d = get_json("https://api.huobi.pro/market/depth?symbol=%s&type=step0" % sym)["tick"]
+    return d["bids"], d["asks"]
+
+
 BOOKS = {"okx": book_okx, "binance": book_binance, "kucoin": book_kucoin,
          "bitget": book_bitget, "gate": book_gate, "mexc": book_mexc,
-         "coinbase": book_coinbase, "bybit": book_bybit}
+         "coinbase": book_coinbase, "upbit": book_upbit, "htx": book_htx}
 
 
 # ---------------------------------------------------------------------- core
@@ -322,10 +444,11 @@ def new_events_from_announcements(state):
         except Exception as e:  # noqa: BLE001
             note_gap("ann:" + venue, e)
             continue
+        extract = VENUE_TICKERS.get(venue, tickers_from)
         for a in anns:
             if a["ts"] < horizon:
                 continue
-            for tk in tickers_from(a["title"]):
+            for tk in (a.get("tickers") or extract(a["title"])):
                 ev = state["events"].get(tk)
                 if ev is None:
                     ev = state["events"][tk] = {

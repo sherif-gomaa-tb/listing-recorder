@@ -2,9 +2,16 @@
 
 Read-only recorder for new-listing announcements and the prices that follow them.
 
-It reads the public listing-announcement feeds of OKX, KuCoin, Bitget, Binance and Bybit,
-and diffs the public spot instrument lists of Gate, MEXC and Coinbase (which have no
-readable announcement feed). For every coin it learns about that way, it then samples once
+It reads the public listing-announcement feeds of OKX, KuCoin, Bitget, Binance and Upbit,
+reads HTX and Kraken listing notices through a free public compilation of the exchanges'
+own announcements, and diffs the public spot instrument lists of Gate, MEXC and Coinbase
+(which have no readable announcement feed).
+
+Bybit is not read. Its API answers 403 "the Amazon CloudFront distribution is configured to
+block access from your country" from GitHub's US runners, so it can never be reached from
+this workflow. Reading it only wrote a failure into `data/gaps.jsonl` every ten minutes
+(2,082 rows, zero coverage between 17 Dec 08:53Z and 18 Dec 17:58Z). Coverage comes back the
+day Bybit stops blocking these runners or the recorder runs somewhere it does not block. For every coin it learns about that way, it then samples once
 a minute, on every venue where the coin trades on spot, the best bid, the best ask, the
 spread, and the resting depth within 1% of the mid.
 
@@ -42,3 +49,47 @@ per-minute price ticks inside the gap are).
 
 Every minute for the first 8 hours after a coin first trades on a venue, then every 5
 minutes, up to 7 days after the announcement. Events older than 60 days are dropped.
+
+## Measurable windows
+
+A listing is only measurable when the announcement has a known time and the first tradable
+price comes measurably later. For each event the window is `first_tradable[venue] - ann_ts`
+for the venue that announced it.
+
+- A window longer than 5 minutes counts as measurable and goes into the sample.
+- A venue that publishes the announcement in the same second as the first price (the
+  instrument-list diff venues, and any announcement feed that only posts at trading time)
+  is recorded but marked **not measurable**, and is kept out of the sample counts.
+
+Upbit, KuCoin and HTX publish the listing notice before the market opens, which makes their
+windows measurable. Kraken publishes only "available for trading" notices, so its windows
+come out at roughly zero and it stays out of the sample; it is recorded for completeness.
+
+## HTX and Kraken announcements
+
+HTX and Kraken have no public JSON announcement feed we can read directly, and Bitget's own
+feed now puts copy-trading notices on its first page so listings fall off it, so their
+notices come from the free compilation at https://cexready.com/new-listings/ (JSON at
+`/new-listings/data.json`, no key, refreshed about every 30 minutes). It republishes each
+exchange's own notice with the exchange's own timestamp and a link to the original page.
+Only rows marked `method=announcement` and `type=Spot` are used; rows marked
+`api-start-time` or `first-seen` describe the trading start or a pair appearing, not an
+announcement, so they are skipped. Prices still come from the exchanges themselves
+(api.huobi.pro for HTX), never from the compilation.
+
+The compilation's timestamp is checked against the exchange's own page, because a window
+measured from a scraped-at time instead of the published time would be wrong. First check,
+18 Dec 2026, the first five HTX spot notices: every one matched the exchange page to under a
+second.
+
+| notice | exchange page (UTC) | compilation | difference |
+| --- | --- | --- | --- |
+| PHELIX open trading | 2026-12-13 09:08:16 | 09:08:16.787Z | 0.8s |
+| PHELIX will list | 2026-12-13 05:56:49 | 05:56:49.550Z | 0.6s |
+| PREDICT open trading | 2026-12-11 09:51:50 | 09:51:50.636Z | 0.6s |
+| GNOT open trading | 2026-12-11 03:06:41 | 03:06:41.301Z | 0.3s |
+| GNOT will list | 2026-12-11 02:40:05 | 02:40:05.529Z | 0.5s |
+
+The same check was run on Bitget's four spot listing notices in the compilation: all four
+matched Bitget's own article timestamp exactly (GEN 2026-12-15 09:00, STRN 2026-12-09 08:30,
+MTX 2026-11-10 04:00, KOR 2026-11-04 02:00).
