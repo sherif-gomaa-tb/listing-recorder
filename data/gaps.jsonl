@@ -2354,3 +2354,6 @@
 {"ts":"2026-12-19T16:31:43Z","source":"pairs:coinbase","error":"HTTP Error 503: Service Unavailable"}
 {"ts":"2026-12-19T16:31:45Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-19T16:31:49Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-19T16:41:43Z","source":"pairs:coinbase","error":"HTTP Error 503: Service Unavailable"}
+{"ts":"2026-12-19T16:41:45Z","source":"pairs:bybit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-19T16:41:49Z","source":"ann:bybit","error":"HTTP Error 403: Forbidden"}
