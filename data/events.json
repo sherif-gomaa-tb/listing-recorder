@@ -34,6 +34,38 @@
    "status": "watching",
    "ticker": "AGENC"
   },
+  "ANTS": {
+   "ann_ts": 1796688000,
+   "anns": [
+    {
+     "id": "cex:f441a4404ddd1e08",
+     "title": "ANTS is available for trading!",
+     "ts": 1796688000,
+     "url": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading",
+     "venue": "kraken"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "ANTS"
+  },
+  "BFI": {
+   "ann_ts": 1795132800,
+   "anns": [
+    {
+     "id": "cex:77b90bad0beac72d",
+     "title": "BFI is available for trading!",
+     "ts": 1795132800,
+     "url": "https://blog.kraken.com/product/asset-listings/bfi-is-available-for-trading",
+     "venue": "kraken"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "BFI"
+  },
   "BNB5L": {
    "ann_ts": 1797410078,
    "anns": [
@@ -212,6 +244,13 @@
      "ts": 1797327540,
      "url": "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1?lang=en_US",
      "venue": "kucoin"
+    },
+    {
+     "id": "cex:f9b3adad09b886c2",
+     "title": "Bitget to list GenLayer (GEN) in the AI zone",
+     "ts": 1797325200,
+     "url": "https://www.bitget.com/support/articles/12560603901825",
+     "venue": "bitget"
     }
    ],
    "first_seen": "2026-12-15T09:42:41Z",
@@ -222,6 +261,29 @@
    },
    "status": "watching",
    "ticker": "GEN"
+  },
+  "GNOT": {
+   "ann_ts": 1796958401,
+   "anns": [
+    {
+     "id": "cex:5cb08168371ce830",
+     "title": "HTX to Open Trading for GNOT(Gno.Land) at 10:00 (UTC) on December 11, 2026",
+     "ts": 1796958401,
+     "url": "https://www.htx.com/en-us/support/55051280065020",
+     "venue": "htx"
+    },
+    {
+     "id": "cex:9ce4cf6f0e167b3b",
+     "title": "HTX Will List GNOT (Gno.Land) in the Innovation Zone on December 11, 2026",
+     "ts": 1796956805,
+     "url": "https://www.htx.com/en-us/support/45051278914505",
+     "venue": "htx"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "GNOT"
   },
   "H3L": {
    "ann_ts": 1797410078,
@@ -290,6 +352,45 @@
    "status": "closed",
    "ticker": "INFI"
   },
+  "IRYS": {
+   "ann_ts": 1795679869,
+   "anns": [
+    {
+     "id": "cex:126b6c40902de029",
+     "title": "HTX Will List IRYS (Irys) on November 26, 2026",
+     "ts": 1795679869,
+     "url": "https://www.htx.com/en-us/support/55050001929526",
+     "venue": "htx"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "IRYS"
+  },
+  "KMNO": {
+   "ann_ts": 1796284226,
+   "anns": [
+    {
+     "id": "cex:c7b3d0d32bee2054",
+     "title": "HTX to Open Trading for KMNO(Kamino) at 10:00 (UTC) on December 3, 2026",
+     "ts": 1796284226,
+     "url": "https://www.htx.com/en-us/support/35050605669289",
+     "venue": "htx"
+    },
+    {
+     "id": "cex:6bab89972344ba73",
+     "title": "HTX Will List KMNO (Kamino) on December 3, 2026",
+     "ts": 1796282995,
+     "url": "https://www.htx.com/en-us/support/55050605026774",
+     "venue": "htx"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "KMNO"
+  },
   "KNTQ": {
    "ann_ts": 1795748640,
    "anns": [
@@ -357,7 +458,7 @@
    "ticker": "NANA"
   },
   "PHELIX": {
-   "ann_ts": 1797145260,
+   "ann_ts": 1797152896,
    "anns": [
     {
      "id": "kucoin:366821",
@@ -365,14 +466,52 @@
      "ts": 1797145260,
      "url": "https://www.kucoin.com/announcement/en-world-premiere-openhelix-phelix-listed-on-kucoin?lang=en_US",
      "venue": "kucoin"
+    },
+    {
+     "id": "cex:f76cd67eddb7ae6a",
+     "title": "HTX to Open Trading for PHELIX(Openhelix) at 08:10 (UTC) on December 14, 2026",
+     "ts": 1797152896,
+     "url": "https://www.htx.com/en-us/support/25051464643847",
+     "venue": "htx"
+    },
+    {
+     "id": "cex:ae1dce965698b980",
+     "title": "HTX Will List PHELIX (Openhelix) in the Innovation Zone on December 14, 2026",
+     "ts": 1797141409,
+     "url": "https://www.htx.com/en-us/support/25051463527232",
+     "venue": "htx"
     }
    ],
    "first_seen": "2026-12-13T07:09:41Z",
    "first_tradable": {
+    "htx": "2026-12-19T18:36:20Z",
     "kucoin": "2026-12-14T08:17:10Z"
    },
    "status": "watching",
    "ticker": "PHELIX"
+  },
+  "PIEVERSE": {
+   "ann_ts": 1795164674,
+   "anns": [
+    {
+     "id": "cex:027263260109f34f",
+     "title": "HTX to Open Trading for PIEVERSE(Pieverse) at 13:00 (UTC) on November 20, 2026",
+     "ts": 1795164674,
+     "url": "https://www.htx.com/en-us/support/105049486015552",
+     "venue": "htx"
+    },
+    {
+     "id": "cex:c1330081734f3c14",
+     "title": "HTX Will List PIEVERSE (Pieverse) on November 20, 2026",
+     "ts": 1795163405,
+     "url": "https://www.htx.com/en-us/support/45049482185731",
+     "venue": "htx"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "PIEVERSE"
   },
   "PINO": {
    "ann_ts": 1797489242,
@@ -413,7 +552,7 @@
    "ticker": "POWER"
   },
   "PREDICT": {
-   "ann_ts": 1796957100,
+   "ann_ts": 1796982710,
    "anns": [
     {
      "id": "kucoin:366221",
@@ -421,6 +560,13 @@
      "ts": 1796957100,
      "url": "https://www.kucoin.com/announcement/en-world-premiere-predict-predict-listed-on-kucoin?lang=en_US",
      "venue": "kucoin"
+    },
+    {
+     "id": "cex:ab767c0788357fd0",
+     "title": "HTX to Open Trading for PREDICT(Predict.fun) at 12:00 (UTC) on December 11, 2026",
+     "ts": 1796982710,
+     "url": "https://www.htx.com/en-us/support/75051304321083",
+     "venue": "htx"
     }
    ],
    "first_seen": "2026-12-11T11:10:23Z",
@@ -501,7 +647,7 @@
    "ticker": "SOL5L"
   },
   "STRN": {
-   "ann_ts": 1796789100,
+   "ann_ts": 1796805000,
    "anns": [
     {
      "id": "kucoin:365157",
@@ -509,6 +655,20 @@
      "ts": 1796789100,
      "url": "https://www.kucoin.com/announcement/en-world-premiere-saturn-strn-listed-on-kucoin-1?lang=en_US",
      "venue": "kucoin"
+    },
+    {
+     "id": "cex:c25e998591f6edc8",
+     "title": "Bitget to list Saturn (STRN) in the DeFi zone",
+     "ts": 1796805000,
+     "url": "https://www.bitget.com/support/articles/12560603902184",
+     "venue": "bitget"
+    },
+    {
+     "id": "cex:d8e32d850506e48d",
+     "title": "STRN is available for trading!",
+     "ts": 1796774400,
+     "url": "https://blog.kraken.com/product/asset-listings/strn-is-available-for-trading",
+     "venue": "kraken"
     }
    ],
    "first_seen": "2026-12-11T11:10:23Z",
@@ -608,6 +768,38 @@
    "status": "closed",
    "ticker": "VERITY"
   },
+  "VERONA": {
+   "ann_ts": 1796947200,
+   "anns": [
+    {
+     "id": "cex:e783de630b5d5fb1",
+     "title": "VERONA is available for trading!",
+     "ts": 1796947200,
+     "url": "https://blog.kraken.com/product/asset-listings/verona-is-available-for-trading",
+     "venue": "kraken"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "VERONA"
+  },
+  "VVV": {
+   "ann_ts": 1795163539,
+   "anns": [
+    {
+     "id": "cex:9794416f58405586",
+     "title": "HTX Will List VVV (Venice) on November 20, 2026",
+     "ts": 1795163539,
+     "url": "https://www.htx.com/en-us/support/85049484951832",
+     "venue": "htx"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "VVV"
+  },
   "WIF5L": {
    "ann_ts": 1797410078,
    "anns": [
@@ -641,6 +833,22 @@
    },
    "status": "watching",
    "ticker": "WLFI3L"
+  },
+  "XTEN": {
+   "ann_ts": 1795996800,
+   "anns": [
+    {
+     "id": "cex:3ea77c82fb7123c3",
+     "title": "XTEN is available for trading!",
+     "ts": 1795996800,
+     "url": "https://blog.kraken.com/product/asset-listings/xten-is-available-for-trading",
+     "venue": "kraken"
+    }
+   ],
+   "first_seen": "2026-12-19T18:36:16Z",
+   "first_tradable": {},
+   "status": "closed",
+   "ticker": "XTEN"
   }
  },
  "pairs_digest": {
