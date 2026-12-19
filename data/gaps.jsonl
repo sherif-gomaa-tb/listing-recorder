@@ -2389,3 +2389,6 @@
 {"ts":"2026-12-19T18:46:19Z","source":"ann:upbit","error":"HTTP Error 400: Bad Request"}
 {"ts":"2026-12-19T18:46:19Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-19T18:46:19Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-19T18:56:19Z","source":"ann:upbit","error":"HTTP Error 400: Bad Request"}
+{"ts":"2026-12-19T18:56:19Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-19T18:56:19Z","source":"cexready:okx","error":"source reported not ok or stale"}
