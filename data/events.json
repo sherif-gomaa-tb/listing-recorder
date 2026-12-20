@@ -1,4 +1,9 @@
 {
+ "counts": {
+  "new_listing": 56,
+  "new_market": 0,
+  "new_pair": 0
+ },
  "events": {
   "ADA5L": {
    "ann_ts": 1797410078,
