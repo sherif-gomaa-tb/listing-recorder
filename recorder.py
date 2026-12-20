@@ -166,6 +166,26 @@ def ann_bybit():
 UPBIT_LIST = re.compile(r"(market support for|new listing|\uc2e0\uaddc \uc0c1\uc7a5|\uac70\ub798\uc9c0\uc6d0|\uc0c1\uc7a5)", re.I)
 UPBIT_SKIP = re.compile(r"(\uc885\ub8cc|delist|investment warning|\uc720\uc758|caution|"
                         r"suspension|trading support end)", re.I)
+# A pair added on Upbit for a coin that already trades elsewhere. It is a real listing
+# event on Upbit, but it is not a new coin, so it is kept as its own class and counted
+# apart from new listings.
+UPBIT_NEW_MARKET = re.compile(r"(\ub9c8\ucf13\s*\ub514\uc9c0\ud138\s*\uc790\uc0b0\s*\ucd94\uac00"
+                              r"|digital asset addition|new market)", re.I)
+
+
+def upbit_kind(title):
+    """Classify an Upbit trade notice: 'new_listing', 'new_market', or None to skip.
+
+    The skip words win over everything: a notice that ends trading support for a coin
+    contains the listing words and must never be recorded as a listing.
+    """
+    if UPBIT_SKIP.search(title):
+        return None
+    if UPBIT_LIST.search(title):
+        return "new_listing"
+    if UPBIT_NEW_MARKET.search(title):
+        return "new_market"
+    return None
 
 
 def _epoch_from_iso(s):
@@ -177,25 +197,27 @@ def _epoch_from_iso(s):
 
 def ann_upbit():
     """Upbit trade notices. Upbit publishes the listing before the market opens,
-    so the announcement time is usually well before the first tradable price."""
+    so the announcement time is usually well before the first tradable price.
+
+    The endpoint rejects per_page=50 with HTTP 400 (error_code -1, "Bad request");
+    20 per page is accepted. One page covers the 30-day horizon the recorder
+    keeps, so a single page is fetched per poll and no page-2 request is made.
+    """
     out = []
-    for page in (1, 2):
-        url = ("https://api-manager.upbit.com/api/v1/announcements?os=web&page=%d"
-               "&per_page=50&category=trade&_=%d" % (page, int(time.time() * 1000)))
-        j = get_json(url, headers={"User-Agent": BROWSER_UA, "Accept": "application/json"})
-        notices = (j.get("data") or {}).get("notices") or []
-        for a in notices:
-            out.append({"venue": "upbit", "id": "upbit:" + str(a.get("id")),
-                        "title": a.get("title") or "",
-                        "ts": _epoch_from_iso(a.get("listed_at") or a.get("first_listed_at")),
-                        "url": "https://upbit.com/service_center/notice?id=%s" % a.get("id")})
-        if len(notices) < 50:
-            break
+    url = ("https://api-manager.upbit.com/api/v1/announcements?os=web&page=1"
+           "&per_page=20&category=trade&_=%d" % int(time.time() * 1000))
+    j = get_json(url, headers={"User-Agent": BROWSER_UA, "Accept": "application/json"})
+    for a in (j.get("data") or {}).get("notices") or []:
+        title = a.get("title") or ""
+        out.append({"venue": "upbit", "id": "upbit:" + str(a.get("id")),
+                    "title": title, "kind": upbit_kind(title),
+                    "ts": _epoch_from_iso(a.get("listed_at") or a.get("first_listed_at")),
+                    "url": "https://upbit.com/service_center/notice?id=%s" % a.get("id")})
     return out
 
 
 def tickers_from_upbit(title):
-    if not UPBIT_LIST.search(title) or UPBIT_SKIP.search(title):
+    if upbit_kind(title) is None:
         return []
     out = []
     for m in re.finditer(r"\(([A-Z0-9]{2,12})\)", title):
@@ -460,7 +482,8 @@ def new_events_from_announcements(state):
                 if all(x["id"] != a["id"] for x in ev["anns"]):
                     ev["anns"].append({"venue": a["venue"], "id": a["id"],
                                        "title": a["title"], "ts": a["ts"],
-                                       "url": a.get("url", "")})
+                                       "url": a.get("url", ""),
+                                       "kind": a.get("kind") or "new_listing"})
     return created
 
 
@@ -480,7 +503,7 @@ def new_events_from_diffs(state, prev_digest):
             state["events"][tk] = {"ticker": tk, "first_seen": now,
                                    "anns": [{"venue": venue, "id": "pair_new:" + tk,
                                              "title": "new spot pair on " + venue,
-                                             "ts": int(time.time())}],
+                                             "ts": int(time.time()), "kind": "new_pair"}],
                                    "ann_ts": int(time.time()),
                                    "first_tradable": {venue: now},
                                    "status": "watching"}
@@ -533,8 +556,24 @@ def prune(state):
         del state["events"][tk]
 
 
+EVENT_KINDS = ("new_listing", "new_market", "new_pair")
+
+
+def event_counts(events):
+    """Announcements per class. Counted per announcement, not per ticker: a coin can
+    have a new_listing on one venue and a new_market on another, and the two classes
+    must stay apart."""
+    out = {k: 0 for k in EVENT_KINDS}
+    for ev in events.values():
+        for a in ev.get("anns") or []:
+            k = a.get("kind") or "new_listing"
+            out[k] = out.get(k, 0) + 1
+    return out
+
+
 def public_state(state):
     out = {k: v for k, v in state.items() if k != "pairs"}
+    out["counts"] = event_counts(state["events"])
     return out
 
 

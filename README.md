@@ -28,8 +28,9 @@ traded at on that venue, with no assumption about the listing time.
 
 ## What it writes
 
-- `data/events.json` — one record per ticker: the announcements that named it, the first
-  tradable timestamp per venue, and its state.
+- `data/events.json` — one record per ticker: the announcements that named it (each with
+  its class, see below), the first tradable timestamp per venue, and its state. A `counts`
+  block totals the announcements in each class.
 - `data/samples/YYYY-MM.jsonl` — one row per venue per sample:
   `t` time, `tk` ticker, `v` venue, `s` symbol, `b` bid, `a` ask, `m` mid,
   `sb` bid depth in USDT within 1%, `sa` ask depth in USDT within 1%, `sp` spread in bps.
@@ -64,6 +65,28 @@ for the venue that announced it.
 Upbit, KuCoin and HTX publish the listing notice before the market opens, which makes their
 windows measurable. Kraken publishes only "available for trading" notices, so its windows
 come out at roughly zero and it stays out of the sample; it is recorded for completeness.
+
+### Three classes, counted apart
+
+Announcements carry a class, and the classes are never added into one number. Merging them
+would quietly change what "a listing" means and make one day's count incomparable with the
+next.
+
+| class | what it is | where it comes from |
+| --- | --- | --- |
+| `new_listing` | a coin newly listed on a venue | OKX, KuCoin, Bitget and Binance own feeds, Upbit `신규 거래지원` notices, HTX and Kraken through the compilation |
+| `new_market` | a new pair on Upbit for a coin that already trades elsewhere | Upbit `마켓 디지털 자산 추가` notices |
+| `new_pair` | a symbol that appears in a venue's instrument list with no announcement to read | the Gate, MEXC and Coinbase instrument-list diffs |
+
+Each class keeps its own measurable-window count and, once a few days of samples are in, its
+own spread and depth stats. `new_market` is measurable on the same rule as `new_listing`,
+because Upbit posts that notice before the market opens too; it is counted on its own so the
+listing series stays clean. `new_pair` is not measurable by construction: the symbol appears
+in the instrument list at the moment it becomes tradable, so its window is zero.
+
+`data/events.json` carries the class on every announcement, and a `counts` block gives the
+total per class. A notice that ends trading support for a coin (`거래지원 종료`) is skipped
+before any class is assigned, so a delisting can never be counted as a listing.
 
 ## HTX and Kraken announcements
 
