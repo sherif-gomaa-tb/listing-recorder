@@ -2721,3 +2721,6 @@
 {"ts":"2026-12-20T13:15:00Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T13:15:00Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T13:15:00Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T13:24:59Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T13:24:59Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T13:24:59Z","source":"cexready:okx","error":"source reported not ok or stale"}
