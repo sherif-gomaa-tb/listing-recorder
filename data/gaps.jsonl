@@ -2576,3 +2576,6 @@
 {"ts":"2026-12-20T05:18:05Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-20T05:18:05Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T05:18:05Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T05:28:05Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-20T05:28:06Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T05:28:06Z","source":"cexready:okx","error":"source reported not ok or stale"}
