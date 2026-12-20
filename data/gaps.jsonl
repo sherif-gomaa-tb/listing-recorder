@@ -2715,3 +2715,5 @@
 {"ts":"2026-12-20T12:28:49Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T12:38:49Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-20T12:38:49Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T12:44:59Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T12:54:59Z","source":"cexready:okx","error":"source reported not ok or stale"}
