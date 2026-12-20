@@ -51,6 +51,22 @@ per-minute price ticks inside the gap are).
 Every minute for the first 8 hours after a coin first trades on a venue, then every 5
 minutes, up to 7 days after the announcement. Events older than 60 days are dropped.
 
+## Upbit
+
+Upbit is not read here. Its announcements host (`api-manager.upbit.com`) answers HTTP 403
+Forbidden to GitHub's runner addresses on every poll and every query, while the same request
+from outside GitHub answers 200: that is a block on the host, not on the query, and it began on
+20 Dec 2026 at 00:48Z. The parameter bug that preceded it (the endpoint rejects `per_page=50`
+with HTTP 400) is fixed, but a correct query still gets the 403 from these runners.
+
+Upbit's instrument list (`api.upbit.com/v1/market/all`) is **not** blocked, so Upbit prices are
+still sampled for coins that other venues announce; only its announcements are unreachable.
+
+Because the block is permanent, no upbit announcement row is written and no gap row is written
+either: a fact that never changes belongs in this file, not in `data/gaps.jsonl` every ten
+minutes. The `new_market` class exists for Upbit's market-addition notices and is currently fed
+by nothing.
+
 ## Measurable windows
 
 A listing is only measurable when the announcement has a known time and the first tradable

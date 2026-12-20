@@ -196,8 +196,13 @@ def _epoch_from_iso(s):
 
 
 def ann_upbit():
-    """Upbit trade notices. Upbit publishes the listing before the market opens,
-    so the announcement time is usually well before the first tradable price.
+    """Upbit trade notices. NOT CALLED: api-manager.upbit.com answers 403 to GitHub's runners.
+
+    Kept rather than deleted so the parsing and the two-class rule survive if the feed is ever
+    reachable from here again; see ANNOUNCERS for why it is out of the poll.
+
+    Upbit publishes the listing before the market opens, so the announcement time is usually
+    well before the first tradable price.
 
     The endpoint rejects per_page=50 with HTTP 400 (error_code -1, "Bad request");
     20 per page is accepted. One page covers the 30-day horizon the recorder
@@ -267,8 +272,15 @@ def ann_cexready():
 # Bybit is deliberately absent: its API answers 403 "the Amazon CloudFront distribution is
 # configured to block access from your country" on GitHub's US runners, so it can never be
 # read here. It is left out instead of writing a gap row every ten minutes.
+# Upbit is deliberately absent from the announcement feeds. Its announcements host
+# (api-manager.upbit.com) answers HTTP 403 Forbidden to GitHub's runner addresses on every poll
+# and every query, while the same request from outside GitHub answers 200 - a block on the host,
+# not on the query. It began on 20 Dec 2026 at 00:48Z. Upbit's instrument list (api.upbit.com)
+# is not blocked, so Upbit prices are still sampled for coins other venues announce. Writing a
+# 403 into gaps every ten minutes would describe a permanent fact as a stream of incidents, so
+# it is recorded here and in the README once instead.
 ANNOUNCERS = {"okx": ann_okx, "kucoin": ann_kucoin, "bitget": ann_bitget,
-              "binance": ann_binance, "upbit": ann_upbit, "cexready": ann_cexready}
+              "binance": ann_binance, "cexready": ann_cexready}
 
 VENUE_TICKERS = {"upbit": tickers_from_upbit}
 
