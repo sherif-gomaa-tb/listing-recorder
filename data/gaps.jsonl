@@ -2802,3 +2802,6 @@
 {"ts":"2026-12-20T19:05:16Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T19:15:15Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T19:25:16Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T19:35:17Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T19:35:17Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T19:35:17Z","source":"cexready:okx","error":"source reported not ok or stale"}
