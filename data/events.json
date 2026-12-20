@@ -595,6 +595,23 @@
    "status": "closed",
    "ticker": "PWT"
   },
+  "QUADRA": {
+   "ann_ts": 1797739086,
+   "anns": [
+    {
+     "id": "pair_new:QUADRA",
+     "title": "new spot pair on mexc",
+     "ts": 1797739086,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-20T03:58:06Z",
+   "first_tradable": {
+    "mexc": "2026-12-20T03:58:06Z"
+   },
+   "status": "watching",
+   "ticker": "QUADRA"
+  },
   "SKYAI3S": {
    "ann_ts": 1797410078,
    "anns": [
@@ -4086,6 +4103,7 @@
    "QQQON",
    "QRL",
    "QTUM",
+   "QUADRA",
    "QUAI",
    "QUBIC",
    "RACA",
