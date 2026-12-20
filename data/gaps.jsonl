@@ -2704,3 +2704,4 @@
 {"ts":"2026-12-20T11:18:51Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T11:28:49Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-20T11:28:49Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T11:38:50Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
