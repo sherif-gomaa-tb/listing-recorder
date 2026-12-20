@@ -2694,3 +2694,6 @@
 {"ts":"2026-12-20T10:48:50Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
 {"ts":"2026-12-20T10:48:50Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
 {"ts":"2026-12-20T10:48:50Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T10:58:53Z","source":"ann:upbit","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-20T10:58:54Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-20T10:58:54Z","source":"cexready:okx","error":"source reported not ok or stale"}
