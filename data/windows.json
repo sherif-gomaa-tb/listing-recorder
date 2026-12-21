@@ -1,0 +1,240 @@
+{
+ "updated": "2026-12-21T09:24:35Z",
+ "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
+ "counts": {
+  "kucoin": {
+   "rows": 10,
+   "measurable": 10,
+   "tickers_measurable": [
+    "GAIB",
+    "GEN",
+    "KNTQ",
+    "PHELIX",
+    "POWER",
+    "PREDICT",
+    "PWT",
+    "STRN",
+    "TAKE",
+    "VERITY"
+   ]
+  },
+  "bitget": {
+   "rows": 2,
+   "measurable": 2,
+   "tickers_measurable": [
+    "GEN",
+    "STRN"
+   ]
+  },
+  "binance": {
+   "rows": 1,
+   "measurable": 1,
+   "tickers_measurable": [
+    "MON"
+   ]
+  },
+  "htx": {
+   "rows": 8,
+   "measurable": 8,
+   "tickers_measurable": [
+    "GNOT",
+    "IRYS",
+    "KMNO",
+    "PHELIX",
+    "PREDICT"
+   ]
+  }
+ },
+ "total_measurable": 21,
+ "windows": [
+  {
+   "ticker": "MON",
+   "venue": "binance",
+   "symbol": "MONUSDT",
+   "ann_ts": "2026-12-02T06:52:55Z",
+   "first_trade": "2026-12-02T10:00:00Z",
+   "window_min": 187.1,
+   "measurable": true
+  },
+  {
+   "ticker": "STRN",
+   "venue": "bitget",
+   "symbol": "STRNUSDT",
+   "ann_ts": "2026-12-09T08:30:00Z",
+   "first_trade": "2026-12-09T15:51:00Z",
+   "window_min": 441.0,
+   "measurable": true
+  },
+  {
+   "ticker": "GEN",
+   "venue": "bitget",
+   "symbol": "GENUSDT",
+   "ann_ts": "2026-12-15T09:00:00Z",
+   "first_trade": "2026-12-15T16:21:00Z",
+   "window_min": 441.0,
+   "measurable": true
+  },
+  {
+   "ticker": "IRYS",
+   "venue": "htx",
+   "symbol": "irysusdt",
+   "ann_ts": "2026-11-26T07:57:49Z",
+   "first_trade": "2026-11-26T11:00:00Z",
+   "window_min": 182.2,
+   "measurable": true
+  },
+  {
+   "ticker": "KMNO",
+   "venue": "htx",
+   "symbol": "kmnousdt",
+   "ann_ts": "2026-12-03T07:29:55Z",
+   "first_trade": "2026-12-03T10:00:00Z",
+   "window_min": 150.1,
+   "measurable": true
+  },
+  {
+   "ticker": "KMNO",
+   "venue": "htx",
+   "symbol": "kmnousdt",
+   "ann_ts": "2026-12-03T07:50:26Z",
+   "first_trade": "2026-12-03T10:00:00Z",
+   "window_min": 129.6,
+   "measurable": true
+  },
+  {
+   "ticker": "GNOT",
+   "venue": "htx",
+   "symbol": "gnotusdt",
+   "ann_ts": "2026-12-11T02:40:05Z",
+   "first_trade": "2026-12-11T10:00:00Z",
+   "window_min": 439.9,
+   "measurable": true
+  },
+  {
+   "ticker": "GNOT",
+   "venue": "htx",
+   "symbol": "gnotusdt",
+   "ann_ts": "2026-12-11T03:06:41Z",
+   "first_trade": "2026-12-11T10:00:00Z",
+   "window_min": 413.3,
+   "measurable": true
+  },
+  {
+   "ticker": "PREDICT",
+   "venue": "htx",
+   "symbol": "predictusdt",
+   "ann_ts": "2026-12-11T09:51:50Z",
+   "first_trade": "2026-12-11T12:00:00Z",
+   "window_min": 128.2,
+   "measurable": true
+  },
+  {
+   "ticker": "PHELIX",
+   "venue": "htx",
+   "symbol": "phelixusdt",
+   "ann_ts": "2026-12-13T05:56:49Z",
+   "first_trade": "2026-12-14T08:00:00Z",
+   "window_min": 1563.2,
+   "measurable": true
+  },
+  {
+   "ticker": "PHELIX",
+   "venue": "htx",
+   "symbol": "phelixusdt",
+   "ann_ts": "2026-12-13T09:08:16Z",
+   "first_trade": "2026-12-14T08:00:00Z",
+   "window_min": 1371.7,
+   "measurable": true
+  },
+  {
+   "ticker": "VERITY",
+   "venue": "kucoin",
+   "symbol": "VERITY-USDT",
+   "ann_ts": "2026-11-25T08:17:00Z",
+   "first_trade": "2026-11-26T08:00:00Z",
+   "window_min": 1423.0,
+   "measurable": true
+  },
+  {
+   "ticker": "KNTQ",
+   "venue": "kucoin",
+   "symbol": "KNTQ-USDT",
+   "ann_ts": "2026-11-27T03:04:00Z",
+   "first_trade": "2026-11-27T09:00:00Z",
+   "window_min": 356.0,
+   "measurable": true
+  },
+  {
+   "ticker": "GAIB",
+   "venue": "kucoin",
+   "symbol": "GAIB-USDT",
+   "ann_ts": "2026-11-27T03:38:00Z",
+   "first_trade": "2026-11-27T10:00:00Z",
+   "window_min": 382.0,
+   "measurable": true
+  },
+  {
+   "ticker": "PWT",
+   "venue": "kucoin",
+   "symbol": "PWT-USDT",
+   "ann_ts": "2026-12-03T02:57:00Z",
+   "first_trade": "2026-12-03T09:00:00Z",
+   "window_min": 363.0,
+   "measurable": true
+  },
+  {
+   "ticker": "TAKE",
+   "venue": "kucoin",
+   "symbol": "TAKE-USDT",
+   "ann_ts": "2026-12-09T02:08:00Z",
+   "first_trade": "2026-12-09T10:00:00Z",
+   "window_min": 472.0,
+   "measurable": true
+  },
+  {
+   "ticker": "STRN",
+   "venue": "kucoin",
+   "symbol": "STRN-USDT",
+   "ann_ts": "2026-12-09T04:05:00Z",
+   "first_trade": "2026-12-09T12:00:00Z",
+   "window_min": 475.0,
+   "measurable": true
+  },
+  {
+   "ticker": "PREDICT",
+   "venue": "kucoin",
+   "symbol": "PREDICT-USDT",
+   "ann_ts": "2026-12-11T02:45:00Z",
+   "first_trade": "2026-12-11T10:00:00Z",
+   "window_min": 435.0,
+   "measurable": true
+  },
+  {
+   "ticker": "PHELIX",
+   "venue": "kucoin",
+   "symbol": "PHELIX-USDT",
+   "ann_ts": "2026-12-13T07:01:00Z",
+   "first_trade": "2026-12-19T06:01:00Z",
+   "window_min": 8580.0,
+   "measurable": true
+  },
+  {
+   "ticker": "GEN",
+   "venue": "kucoin",
+   "symbol": "GEN-USDT",
+   "ann_ts": "2026-12-15T09:39:00Z",
+   "first_trade": "2026-12-15T12:00:00Z",
+   "window_min": 141.0,
+   "measurable": true
+  },
+  {
+   "ticker": "POWER",
+   "venue": "kucoin",
+   "symbol": "POWER-USDT",
+   "ann_ts": "2026-12-18T04:19:00Z",
+   "first_trade": "2026-12-18T10:00:00Z",
+   "window_min": 341.0,
+   "measurable": true
+  }
+ ]
+}
