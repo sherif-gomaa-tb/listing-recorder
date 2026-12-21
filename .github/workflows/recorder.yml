@@ -33,3 +33,13 @@ jobs:
           git config --global user.email "listing-recorder@users.noreply.github.com"
       - name: run recorder
         run: python recorder.py --minutes 350
+      # Measurable windows from the venues that announce before trading opens
+      # (kucoin, bitget, binance, htx). Public klines only: no orders, no funds, no keys.
+      - name: measurable windows
+        run: python windows.py --events data/events.json --out data/windows.json
+      - name: commit windows
+        run: |
+          git add data/windows.json
+          git commit -m "windows $(date -u +%Y-%m-%dT%H:%M:%SZ)" || true
+          git pull --rebase origin main || true
+          git push origin main || true
