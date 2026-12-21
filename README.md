@@ -69,18 +69,34 @@ by nothing.
 
 ## Measurable windows
 
-A listing is only measurable when the announcement has a known time and the first tradable
-price comes measurably later. For each event the window is `first_tradable[venue] - ann_ts`
-for the venue that announced it.
+A listing is only measurable when the announcement has a known time and the first trade comes
+measurably later. For each event and each venue that announced it:
+
+```
+window = first_trade_ts(venue) - ann_ts(venue)
+```
+
+`first_trade_ts` comes from the venue's own public 1-minute kline series: the open time of the
+earliest candle at or after that venue's announcement (`windows.py`). It is deliberately not
+`first_tradable` in `events.json`, which records when *this recorder* first saw a book: that
+one moves with our own start date and once turned a 13 December HTX listing into a 6.5-day
+"window" when HTX coverage was added on 19 December.
 
 - A window longer than 5 minutes counts as measurable and goes into the sample.
-- A venue that publishes the announcement in the same second as the first price (the
-  instrument-list diff venues, and any announcement feed that only posts at trading time)
-  is recorded but marked **not measurable**, and is kept out of the sample counts.
+- `data/windows.json` carries every measured window and the count per venue. The workflow runs
+  `python windows.py` after the recorder step, so events created in a run are measured in the
+  same run, and commits the refreshed file.
+- Venues measured this way: **kucoin, bitget, binance, htx** — they publish the listing notice
+  before the market opens.
+- **Kraken is excluded on purpose.** It publishes only "available for trading" notices at the
+  trading time itself, so its window is zero by construction; it stays in `events.json` for
+  completeness and is kept out of the window counts.
+- The instrument-list diff venues (gate, mexc, coinbase) are not measurable for the same
+  reason: the symbol appears in the list at the moment it becomes tradable.
 
-Upbit, KuCoin and HTX publish the listing notice before the market opens, which makes their
-windows measurable. Kraken publishes only "available for trading" notices, so its windows
-come out at roughly zero and it stays out of the sample; it is recorded for completeness.
+Binance's main API answers HTTP 451 from restricted locations (GitHub's US runners included),
+so the kline lookup falls back to the public market-data mirror `data-api.binance.vision`,
+which serves the same candles with no key.
 
 ### Three classes, counted apart
 
