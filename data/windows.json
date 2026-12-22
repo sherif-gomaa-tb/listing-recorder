@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:48:51Z",
+ "updated": "2026-12-22T18:43:24Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
@@ -19,10 +19,11 @@
    ]
   },
   "bitget": {
-   "rows": 2,
-   "measurable": 2,
+   "rows": 4,
+   "measurable": 4,
    "tickers_measurable": [
     "GEN",
+    "STRATO",
     "STRN"
    ]
   },
@@ -45,7 +46,7 @@
    ]
   }
  },
- "total_measurable": 21,
+ "total_measurable": 23,
  "windows": [
   {
    "ticker": "MON",
@@ -72,6 +73,24 @@
    "ann_ts": "2026-12-15T09:00:00Z",
    "first_trade": "2026-12-15T16:21:00Z",
    "window_min": 441.0,
+   "measurable": true
+  },
+  {
+   "ticker": "STRATO",
+   "venue": "bitget",
+   "symbol": "STRATOUSDT",
+   "ann_ts": "2026-12-22T12:00:00Z",
+   "first_trade": "2026-12-22T14:00:00Z",
+   "window_min": 120.0,
+   "measurable": true
+  },
+  {
+   "ticker": "STRATO",
+   "venue": "bitget",
+   "symbol": "STRATOUSDT",
+   "ann_ts": "2026-12-22T12:00:30Z",
+   "first_trade": "2026-12-22T14:00:00Z",
+   "window_min": 119.5,
    "measurable": true
   },
   {
