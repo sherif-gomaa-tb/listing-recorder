@@ -3360,3 +3360,7 @@
 {"ts":"2026-12-22T12:38:33Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
 {"ts":"2026-12-22T12:48:33Z","source":"cexready:kraken","error":"source reported not ok or stale"}
 {"ts":"2026-12-22T12:48:33Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T12:53:06Z","source":"cexready:kraken","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T12:53:06Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T13:03:05Z","source":"cexready:kraken","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T13:03:05Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
