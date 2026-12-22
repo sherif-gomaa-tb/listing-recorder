@@ -1,6 +1,6 @@
 {
  "counts": {
-  "new_listing": 56,
+  "new_listing": 57,
   "new_market": 0,
   "new_pair": 0
  },
@@ -667,6 +667,23 @@
    },
    "status": "watching",
    "ticker": "SOL5L"
+  },
+  "STRATO": {
+   "ann_ts": 1797940830,
+   "anns": [
+    {
+     "id": "bitget:12560603903960",
+     "kind": "new_listing",
+     "title": "[Initial listing] Bitget to list STRATO (STRATO) in the RWA zone",
+     "ts": 1797940830,
+     "url": "https://www.bitget.com/en/support/articles/12560603903960",
+     "venue": "bitget"
+    }
+   ],
+   "first_seen": "2026-12-22T12:08:31Z",
+   "first_tradable": {},
+   "status": "watching",
+   "ticker": "STRATO"
   },
   "STRN": {
    "ann_ts": 1796805000,
