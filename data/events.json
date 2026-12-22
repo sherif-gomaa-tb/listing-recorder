@@ -1,6 +1,6 @@
 {
  "counts": {
-  "new_listing": 57,
+  "new_listing": 58,
   "new_market": 0,
   "new_pair": 0
  },
@@ -677,6 +677,14 @@
      "title": "[Initial listing] Bitget to list STRATO (STRATO) in the RWA zone",
      "ts": 1797940830,
      "url": "https://www.bitget.com/en/support/articles/12560603903960",
+     "venue": "bitget"
+    },
+    {
+     "id": "cex:6efb775147e6654a",
+     "kind": "new_listing",
+     "title": "Bitget to list STRATO (STRATO) in the RWA zone",
+     "ts": 1797940800,
+     "url": "https://www.bitget.com/support/articles/12560603903960",
      "venue": "bitget"
     }
    ],
