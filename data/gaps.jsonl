@@ -3303,3 +3303,5 @@
 {"ts":"2026-12-22T08:08:33Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-22T08:18:33Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
 {"ts":"2026-12-22T08:18:33Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T08:28:33Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-22T08:28:33Z","source":"cexready:okx","error":"source reported not ok or stale"}
