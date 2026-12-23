@@ -1,6 +1,6 @@
 {
  "counts": {
-  "new_listing": 61,
+  "new_listing": 62,
   "new_market": 0,
   "new_pair": 1
  },
@@ -469,6 +469,23 @@
    },
    "status": "closed",
    "ticker": "NANA"
+  },
+  "NEA": {
+   "ann_ts": 1797998100,
+   "anns": [
+    {
+     "id": "kucoin:369861",
+     "kind": "new_listing",
+     "title": "World Premiere: NewEra (NEA) Listed on KuCoin",
+     "ts": 1797998100,
+     "url": "https://www.kucoin.com/announcement/en-world-premiere-newera-nea-listed-on-kucoin?lang=en_US",
+     "venue": "kucoin"
+    }
+   ],
+   "first_seen": "2026-12-23T03:56:46Z",
+   "first_tradable": {},
+   "status": "watching",
+   "ticker": "NEA"
   },
   "PHELIX": {
    "ann_ts": 1797152896,
