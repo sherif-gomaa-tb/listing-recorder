@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 5
+  "new_pair": 6
  },
  "events": {
   "ADA5L": {
@@ -512,6 +512,24 @@
    },
    "status": "watching",
    "ticker": "NEA"
+  },
+  "PG": {
+   "ann_ts": 1798018715,
+   "anns": [
+    {
+     "id": "pair_new:PG",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798018715,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-23T09:38:35Z",
+   "first_tradable": {
+    "gate": "2026-12-23T09:38:35Z"
+   },
+   "status": "watching",
+   "ticker": "PG"
   },
   "PGG": {
    "ann_ts": 1798018116,
@@ -2698,6 +2716,7 @@
    "PEPON",
    "PEPX",
    "PERP",
+   "PG",
    "PGG",
    "PGON",
    "PGX",
