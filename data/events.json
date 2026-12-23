@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 6
+  "new_pair": 7
  },
  "events": {
   "ADA5L": {
@@ -825,6 +825,26 @@
    },
    "status": "watching",
    "ticker": "SOLC"
+  },
+  "STAR": {
+   "ann_ts": 1798020516,
+   "anns": [
+    {
+     "id": "pair_new:STAR",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798020516,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-23T10:08:36Z",
+   "first_tradable": {
+    "gate": "2026-12-23T10:08:36Z",
+    "kucoin": "2026-12-23T10:08:36Z",
+    "mexc": "2026-12-23T10:08:36Z"
+   },
+   "status": "watching",
+   "ticker": "STAR"
   },
   "STRATO": {
    "ann_ts": 1797940830,
@@ -3031,6 +3051,7 @@
    "SSV",
    "ST",
    "STABLE",
+   "STAR",
    "STBL",
    "STEEM",
    "STETH",
