@@ -3584,3 +3584,7 @@
 {"ts":"2026-12-23T06:46:49Z","source":"ann:okx","error":"HTTP Error 502: Bad Gateway"}
 {"ts":"2026-12-23T06:46:49Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
 {"ts":"2026-12-23T06:46:49Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-23T06:58:36Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-23T06:58:36Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-23T07:08:36Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-23T07:08:36Z","source":"cexready:okx","error":"source reported not ok or stale"}
