@@ -1,14 +1,15 @@
 {
- "updated": "2026-12-23T06:47:07Z",
+ "updated": "2026-12-23T12:48:47Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
-   "rows": 10,
-   "measurable": 10,
+   "rows": 11,
+   "measurable": 11,
    "tickers_measurable": [
     "GAIB",
     "GEN",
     "KNTQ",
+    "NEA",
     "PHELIX",
     "POWER",
     "PREDICT",
@@ -46,7 +47,7 @@
    ]
   }
  },
- "total_measurable": 23,
+ "total_measurable": 24,
  "windows": [
   {
    "ticker": "MON",
@@ -80,8 +81,8 @@
    "venue": "bitget",
    "symbol": "STRATOUSDT",
    "ann_ts": "2026-12-22T12:00:00Z",
-   "first_trade": "2026-12-22T14:08:00Z",
-   "window_min": 128.0,
+   "first_trade": "2026-12-22T19:21:00Z",
+   "window_min": 441.0,
    "measurable": true
   },
   {
@@ -89,8 +90,8 @@
    "venue": "bitget",
    "symbol": "STRATOUSDT",
    "ann_ts": "2026-12-22T12:00:30Z",
-   "first_trade": "2026-12-22T14:08:00Z",
-   "window_min": 127.5,
+   "first_trade": "2026-12-22T19:21:00Z",
+   "window_min": 440.5,
    "measurable": true
   },
   {
@@ -253,6 +254,15 @@
    "ann_ts": "2026-12-18T04:19:00Z",
    "first_trade": "2026-12-18T10:00:00Z",
    "window_min": 341.0,
+   "measurable": true
+  },
+  {
+   "ticker": "NEA",
+   "venue": "kucoin",
+   "symbol": "NEA-USDT",
+   "ann_ts": "2026-12-23T03:55:00Z",
+   "first_trade": "2026-12-23T09:00:00Z",
+   "window_min": 305.0,
    "measurable": true
   }
  ]
