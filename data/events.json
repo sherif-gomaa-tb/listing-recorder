@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 2
+  "new_pair": 5
  },
  "events": {
   "ADA5L": {
@@ -512,6 +512,60 @@
    },
    "status": "watching",
    "ticker": "NEA"
+  },
+  "PGG": {
+   "ann_ts": 1798018116,
+   "anns": [
+    {
+     "id": "pair_new:PGG",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798018116,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-23T09:28:36Z",
+   "first_tradable": {
+    "gate": "2026-12-23T09:28:36Z"
+   },
+   "status": "watching",
+   "ticker": "PGG"
+  },
+  "PGON": {
+   "ann_ts": 1798018116,
+   "anns": [
+    {
+     "id": "pair_new:PGON",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798018116,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-23T09:28:36Z",
+   "first_tradable": {
+    "gate": "2026-12-23T09:28:36Z"
+   },
+   "status": "watching",
+   "ticker": "PGON"
+  },
+  "PGX": {
+   "ann_ts": 1798018116,
+   "anns": [
+    {
+     "id": "pair_new:PGX",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798018116,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-23T09:28:36Z",
+   "first_tradable": {
+    "gate": "2026-12-23T09:28:36Z"
+   },
+   "status": "watching",
+   "ticker": "PGX"
   },
   "PHELIX": {
    "ann_ts": 1797152896,
@@ -2644,6 +2698,9 @@
    "PEPON",
    "PEPX",
    "PERP",
+   "PGG",
+   "PGON",
+   "PGX",
    "PHA",
    "PI",
    "PIEVERSE",
