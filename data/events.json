@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 1
+  "new_pair": 2
  },
  "events": {
   "ADA5L": {
@@ -155,6 +155,30 @@
    },
    "status": "watching",
    "ticker": "CRV3L"
+  },
+  "DIA": {
+   "ann_ts": 1798012716,
+   "anns": [
+    {
+     "id": "pair_new:DIA",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798012716,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-23T07:58:36Z",
+   "first_tradable": {
+    "binance": "2026-12-23T07:58:36Z",
+    "coinbase": "2026-12-23T07:58:36Z",
+    "gate": "2026-12-23T07:58:36Z",
+    "htx": "2026-12-23T07:58:36Z",
+    "kucoin": "2026-12-23T07:58:36Z",
+    "mexc": "2026-12-23T07:58:36Z",
+    "upbit": "2026-12-23T07:58:36Z"
+   },
+   "status": "watching",
+   "ticker": "DIA"
   },
   "ETH5L": {
    "ann_ts": 1797410078,
@@ -3651,6 +3675,7 @@
    "DEUS",
    "DEXE",
    "DGAI",
+   "DIA",
    "DIAM",
    "DIN",
    "DINGO",
