@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 61,
   "new_market": 0,
-  "new_pair": 0
+  "new_pair": 1
  },
  "events": {
   "ADA5L": {
@@ -692,6 +692,24 @@
    },
    "status": "watching",
    "ticker": "SOL5L"
+  },
+  "SOLC": {
+   "ann_ts": 1797997608,
+   "anns": [
+    {
+     "id": "pair_new:SOLC",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1797997608,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-23T03:46:48Z",
+   "first_tradable": {
+    "mexc": "2026-12-23T03:46:48Z"
+   },
+   "status": "watching",
+   "ticker": "SOLC"
   },
   "STRATO": {
    "ann_ts": 1797940830,
@@ -4252,6 +4270,7 @@
    "SOFION",
    "SOIL",
    "SOL",
+   "SOLC",
    "SOLV",
    "SOLVEX",
    "SOMI",
