@@ -507,7 +507,9 @@
     }
    ],
    "first_seen": "2026-12-23T03:56:46Z",
-   "first_tradable": {},
+   "first_tradable": {
+    "kucoin": "2026-12-23T09:08:35Z"
+   },
    "status": "watching",
    "ticker": "NEA"
   },
@@ -2642,9 +2644,6 @@
    "PEPON",
    "PEPX",
    "PERP",
-   "PGG",
-   "PGON",
-   "PGX",
    "PHA",
    "PI",
    "PIEVERSE",
