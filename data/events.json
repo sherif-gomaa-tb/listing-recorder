@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 8
+  "new_pair": 11
  },
  "events": {
   "ADA5L": {
@@ -155,6 +155,24 @@
    },
    "status": "closed",
    "ticker": "CRV3L"
+  },
+  "CRWDON": {
+   "ann_ts": 1798097941,
+   "anns": [
+    {
+     "id": "pair_new:CRWDON",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798097941,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-24T07:39:01Z",
+   "first_tradable": {
+    "mexc": "2026-12-24T07:39:01Z"
+   },
+   "status": "watching",
+   "ticker": "CRWDON"
   },
   "DIA": {
    "ann_ts": 1798012716,
@@ -443,6 +461,25 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "KNTQ"
+  },
+  "KOON": {
+   "ann_ts": 1798097941,
+   "anns": [
+    {
+     "id": "pair_new:KOON",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798097941,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-24T07:39:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T07:39:01Z",
+    "mexc": "2026-12-24T07:39:01Z"
+   },
+   "status": "watching",
+   "ticker": "KOON"
   },
   "LAB3L": {
    "ann_ts": 1797410078,
@@ -1029,6 +1066,25 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "VERONA"
+  },
+  "VON": {
+   "ann_ts": 1798097941,
+   "anns": [
+    {
+     "id": "pair_new:VON",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798097941,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-24T07:39:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T07:39:01Z",
+    "mexc": "2026-12-24T07:39:01Z"
+   },
+   "status": "watching",
+   "ticker": "VON"
   },
   "VVV": {
    "ann_ts": 1795163539,
@@ -3748,6 +3804,7 @@
    "CRMON",
    "CRO",
    "CRV",
+   "CRWDON",
    "CRWVON",
    "CRYPGPT",
    "CSCOON",
@@ -4017,6 +4074,7 @@
    "KNC",
    "KNTQ",
    "KOM",
+   "KOON",
    "KSKD",
    "KSM",
    "KTA",
@@ -4572,6 +4630,7 @@
    "VINE",
    "VIRTUAL",
    "VLX",
+   "VON",
    "VOOI",
    "VOW",
    "VPEPE",
