@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 11
+  "new_pair": 22
  },
  "events": {
   "ADA5L": {
@@ -88,6 +88,24 @@
    "status": "closed",
    "ticker": "BNB5L"
   },
+  "BONK3L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:BONK3L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "BONK3L"
+  },
   "BROK": {
    "ann_ts": 1797339764,
    "anns": [
@@ -138,6 +156,26 @@
    },
    "status": "closed",
    "ticker": "CHIP3L"
+  },
+  "CLO": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:CLO",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z",
+    "kucoin": "2026-12-24T08:09:01Z",
+    "mexc": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "CLO"
   },
   "CRV3L": {
    "ann_ts": 1797410078,
@@ -317,6 +355,24 @@
    "status": "closed",
    "ticker": "GEN"
   },
+  "GENIUS3L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:GENIUS3L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "GENIUS3L"
+  },
   "GNOT": {
    "ann_ts": 1796958401,
    "anns": [
@@ -339,6 +395,24 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "GNOT"
+  },
+  "GRAM5L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:GRAM5L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "GRAM5L"
   },
   "H3L": {
    "ann_ts": 1797410078,
@@ -481,6 +555,24 @@
    "status": "watching",
    "ticker": "KOON"
   },
+  "KORU3L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:KORU3L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "KORU3L"
+  },
   "LAB3L": {
    "ann_ts": 1797410078,
    "anns": [
@@ -497,6 +589,24 @@
    },
    "status": "closed",
    "ticker": "LAB3L"
+  },
+  "LPT3L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:LPT3L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "LPT3L"
   },
   "MON": {
    "ann_ts": 1796194375,
@@ -777,6 +887,24 @@
    "status": "watching",
    "ticker": "QUADRA"
   },
+  "SENT3S": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:SENT3S",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "SENT3S"
+  },
   "SKYAI3S": {
    "ann_ts": 1797410078,
    "anns": [
@@ -846,6 +974,24 @@
    "status": "closed",
    "ticker": "SNDK5L"
   },
+  "SNXX3S": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:SNXX3S",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "SNXX3S"
+  },
   "SOL5L": {
    "ann_ts": 1797410078,
    "anns": [
@@ -880,6 +1026,24 @@
    },
    "status": "watching",
    "ticker": "SOLC"
+  },
+  "SPX3L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:SPX3L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "SPX3L"
   },
   "STAR": {
    "ann_ts": 1798020516,
@@ -928,6 +1092,24 @@
    },
    "status": "watching",
    "ticker": "STRATO"
+  },
+  "STRK3S": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:STRK3S",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "STRK3S"
   },
   "STRN": {
    "ann_ts": 1796805000,
@@ -1168,6 +1350,24 @@
    "first_tradable": {},
    "status": "closed",
    "ticker": "XTEN"
+  },
+  "ZEC5L": {
+   "ann_ts": 1798099741,
+   "anns": [
+    {
+     "id": "pair_new:ZEC5L",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798099741,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-24T08:09:01Z",
+   "first_tradable": {
+    "gate": "2026-12-24T08:09:01Z"
+   },
+   "status": "watching",
+   "ticker": "ZEC5L"
   }
  },
  "pairs_digest": {
@@ -1861,6 +2061,7 @@
    "BONEBONE",
    "BONER",
    "BONK",
+   "BONK3L",
    "BONK3S",
    "BOOP",
    "BORA",
@@ -1965,6 +2166,7 @@
    "CLANKER",
    "CLEAR",
    "CLND",
+   "CLO",
    "CLORE",
    "CLOUD",
    "CMCSAX",
@@ -2238,6 +2440,7 @@
    "GEMS",
    "GEN",
    "GENIUS",
+   "GENIUS3L",
    "GENIUS3S",
    "GEOD",
    "GF",
@@ -2277,6 +2480,7 @@
    "GRAM",
    "GRAM3L",
    "GRAM3S",
+   "GRAM5L",
    "GRAM5S",
    "GRASS",
    "GRIFFAIN",
@@ -2448,6 +2652,7 @@
    "KONET",
    "KOON",
    "KOR",
+   "KORU3L",
    "KORU3S",
    "KORUG",
    "KOX",
@@ -2511,6 +2716,7 @@
    "LOT",
    "LOULOU",
    "LPT",
+   "LPT3L",
    "LPT3S",
    "LQTY",
    "LRC",
@@ -3006,6 +3212,7 @@
    "SENSO",
    "SENT",
    "SENT3L",
+   "SENT3S",
    "SFP",
    "SGR",
    "SHELL",
@@ -3065,6 +3272,7 @@
    "SNTR",
    "SNX",
    "SNXX3L",
+   "SNXX3S",
    "SNXXG",
    "SOIL",
    "SOL",
@@ -3103,6 +3311,7 @@
    "SPO",
    "SPURS",
    "SPX",
+   "SPX3L",
    "SPX3S",
    "SPX5003L",
    "SPX5003S",
@@ -3133,6 +3342,7 @@
    "STREAM",
    "STRK",
    "STRK3L",
+   "STRK3S",
    "STRM",
    "STT",
    "STX",
@@ -3473,6 +3683,7 @@
    "ZEC",
    "ZEC3L",
    "ZEC3S",
+   "ZEC5L",
    "ZEC5S",
    "ZENT",
    "ZEREBRO",
