@@ -4178,3 +4178,5 @@
 {"ts":"2026-12-24T17:23:10Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-24T17:33:10Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-24T17:33:11Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T17:43:09Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-24T17:43:10Z","source":"cexready:okx","error":"source reported not ok or stale"}
