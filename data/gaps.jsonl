@@ -3967,3 +3967,5 @@
 {"ts":"2026-12-24T04:25:30Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-24T04:35:31Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-24T04:45:30Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-24T04:55:31Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-24T04:55:31Z","source":"cexready:okx","error":"source reported not ok or stale"}
