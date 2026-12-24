@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 7
+  "new_pair": 8
  },
  "events": {
   "ADA5L": {
@@ -756,6 +756,24 @@
    },
    "status": "closed",
    "ticker": "SKYAI3S"
+  },
+  "SKYNET": {
+   "ann_ts": 1798083931,
+   "anns": [
+    {
+     "id": "pair_new:SKYNET",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798083931,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-24T03:45:31Z",
+   "first_tradable": {
+    "mexc": "2026-12-24T03:45:31Z"
+   },
+   "status": "watching",
+   "ticker": "SKYNET"
   },
   "SN53": {
    "ann_ts": 1797292800,
@@ -4384,6 +4402,7 @@
    "SKR",
    "SKY",
    "SKYAI",
+   "SKYNET",
    "SLC",
    "SLEEPLESSAI",
    "SLP",
