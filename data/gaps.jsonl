@@ -4249,3 +4249,7 @@
 {"ts":"2026-12-24T21:24:19Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-24T21:24:19Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-24T21:24:19Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T21:34:19Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-24T21:34:19Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T21:34:19Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T21:34:19Z","source":"cexready:okx","error":"source reported not ok or stale"}
