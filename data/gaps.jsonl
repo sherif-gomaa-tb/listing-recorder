@@ -3908,3 +3908,6 @@
 {"ts":"2026-12-24T01:05:32Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-24T01:05:33Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-24T01:05:33Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T01:15:30Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-24T01:15:30Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-24T01:15:30Z","source":"cexready:kucoin","error":"source reported not ok or stale"}
