@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T06:45:59Z",
+ "updated": "2026-12-25T12:50:51Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
-   "rows": 11,
-   "measurable": 11,
+   "rows": 10,
+   "measurable": 10,
    "tickers_measurable": [
     "GAIB",
     "GEN",
@@ -15,8 +15,7 @@
     "PREDICT",
     "PWT",
     "STRN",
-    "TAKE",
-    "VERITY"
+    "TAKE"
    ]
   },
   "bitget": {
@@ -47,7 +46,7 @@
    ]
   }
  },
- "total_measurable": 24,
+ "total_measurable": 23,
  "windows": [
   {
    "ticker": "MON",
@@ -164,15 +163,6 @@
    "ann_ts": "2026-12-13T09:08:16Z",
    "first_trade": "2026-12-14T08:00:00Z",
    "window_min": 1371.7,
-   "measurable": true
-  },
-  {
-   "ticker": "VERITY",
-   "venue": "kucoin",
-   "symbol": "VERITY-USDT",
-   "ann_ts": "2026-11-25T08:17:00Z",
-   "first_trade": "2026-11-26T08:00:00Z",
-   "window_min": 1423.0,
    "measurable": true
   },
   {
