@@ -4371,3 +4371,4 @@
 {"ts":"2026-12-25T04:45:44Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-25T04:55:44Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-25T05:05:44Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-25T05:15:44Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
