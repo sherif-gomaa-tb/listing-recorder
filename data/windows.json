@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:50:51Z",
+ "updated": "2026-12-25T18:42:10Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
