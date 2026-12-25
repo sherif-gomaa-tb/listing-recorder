@@ -4546,3 +4546,8 @@
 {"ts":"2026-12-25T16:11:49Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-25T16:21:49Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-25T16:21:50Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-25T16:31:49Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-25T16:31:50Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-25T16:41:50Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-25T16:41:51Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-25T16:41:51Z","source":"cexready:okx","error":"source reported not ok or stale"}
