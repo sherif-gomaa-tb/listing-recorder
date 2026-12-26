@@ -5042,3 +5042,5 @@
 {"ts":"2026-12-26T23:00:26Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-26T23:10:26Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-26T23:10:27Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-26T23:20:24Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-26T23:20:25Z","source":"cexready:binance","error":"source reported not ok or stale"}
