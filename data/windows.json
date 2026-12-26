@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:45:24Z",
+ "updated": "2026-12-26T12:41:27Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
@@ -35,18 +35,17 @@
    ]
   },
   "htx": {
-   "rows": 8,
-   "measurable": 8,
+   "rows": 7,
+   "measurable": 7,
    "tickers_measurable": [
     "GNOT",
-    "IRYS",
     "KMNO",
     "PHELIX",
     "PREDICT"
    ]
   }
  },
- "total_measurable": 23,
+ "total_measurable": 22,
  "windows": [
   {
    "ticker": "MON",
@@ -91,15 +90,6 @@
    "ann_ts": "2026-12-22T12:00:30Z",
    "first_trade": "2026-12-22T19:21:00Z",
    "window_min": 440.5,
-   "measurable": true
-  },
-  {
-   "ticker": "IRYS",
-   "venue": "htx",
-   "symbol": "irysusdt",
-   "ann_ts": "2026-11-26T07:57:49Z",
-   "first_trade": "2026-11-26T11:00:00Z",
-   "window_min": 182.2,
    "measurable": true
   },
   {
