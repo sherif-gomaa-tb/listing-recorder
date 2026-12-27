@@ -1,14 +1,12 @@
 {
- "updated": "2026-12-27T00:30:46Z",
+ "updated": "2026-12-27T06:43:43Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
-   "rows": 10,
-   "measurable": 10,
+   "rows": 8,
+   "measurable": 8,
    "tickers_measurable": [
-    "GAIB",
     "GEN",
-    "KNTQ",
     "NEA",
     "PHELIX",
     "POWER",
@@ -45,7 +43,7 @@
    ]
   }
  },
- "total_measurable": 22,
+ "total_measurable": 20,
  "windows": [
   {
    "ticker": "MON",
@@ -153,24 +151,6 @@
    "ann_ts": "2026-12-13T09:08:16Z",
    "first_trade": "2026-12-14T08:00:00Z",
    "window_min": 1371.7,
-   "measurable": true
-  },
-  {
-   "ticker": "KNTQ",
-   "venue": "kucoin",
-   "symbol": "KNTQ-USDT",
-   "ann_ts": "2026-11-27T03:04:00Z",
-   "first_trade": "2026-11-27T09:00:00Z",
-   "window_min": 356.0,
-   "measurable": true
-  },
-  {
-   "ticker": "GAIB",
-   "venue": "kucoin",
-   "symbol": "GAIB-USDT",
-   "ann_ts": "2026-11-27T03:38:00Z",
-   "first_trade": "2026-11-27T10:00:00Z",
-   "window_min": 382.0,
    "measurable": true
   },
   {
