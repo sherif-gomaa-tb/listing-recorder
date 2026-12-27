@@ -5269,3 +5269,8 @@
 {"ts":"2026-12-27T14:56:30Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-27T14:56:30Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-27T14:56:30Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-27T15:06:26Z","source":"pairs:okx","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-27T15:06:33Z","source":"ann:okx","error":"HTTP Error 403: Forbidden"}
+{"ts":"2026-12-27T15:06:33Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-27T15:06:34Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-27T15:06:34Z","source":"cexready:okx","error":"source reported not ok or stale"}
