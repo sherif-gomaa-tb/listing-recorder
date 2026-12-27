@@ -5065,3 +5065,4 @@
 {"ts":"2026-12-27T00:30:25Z","source":"cexready:okx","error":"source reported not ok or stale"}
 {"ts":"2026-12-27T00:53:22Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-27T01:03:23Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-27T01:13:22Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
