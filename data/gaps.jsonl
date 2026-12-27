@@ -5129,3 +5129,6 @@
 {"ts":"2026-12-27T06:03:24Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-27T06:03:24Z","source":"cexready:binance","error":"source reported not ok or stale"}
 {"ts":"2026-12-27T06:03:24Z","source":"cexready:okx","error":"source reported not ok or stale"}
+{"ts":"2026-12-27T06:13:23Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-27T06:13:24Z","source":"cexready:binance","error":"source reported not ok or stale"}
+{"ts":"2026-12-27T06:13:24Z","source":"cexready:okx","error":"source reported not ok or stale"}
