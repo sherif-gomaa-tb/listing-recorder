@@ -5069,3 +5069,4 @@
 {"ts":"2026-12-27T01:23:22Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-27T01:33:21Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-27T01:43:21Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-27T01:53:21Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
