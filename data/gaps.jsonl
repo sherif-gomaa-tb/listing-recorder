@@ -5534,3 +5534,5 @@
 {"ts":"2026-12-28T09:30:35Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-28T09:40:36Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
 {"ts":"2026-12-28T09:50:36Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-28T10:00:35Z","source":"ann:bitget","error":"'str' object has no attribute 'get'"}
+{"ts":"2026-12-28T10:00:36Z","source":"cexready:okx","error":"source reported not ok or stale"}
