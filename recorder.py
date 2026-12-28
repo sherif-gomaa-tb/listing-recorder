@@ -126,18 +126,46 @@ def ann_kucoin():
              "url": a.get("annUrl", "")} for a in j["data"]["items"]]
 
 
+BITGET_MAX_PAGES = 25
+
+
 def ann_bitget():
-    j = get_json("https://api.bitget.com/api/v2/public/annoucements"
-                 "?language=en_US&annType=coin_listings")
-    out = []
-    for a in j.get("data", []):
-        sub = (a.get("annSubType") or "").lower()
-        title = a.get("annTitle", "")
-        if "copy" in sub or "copy trade" in title.lower():
-            continue
-        out.append({"venue": "bitget", "id": "bitget:" + str(a["annId"]),
-                    "title": title, "ts": int(a["cTime"]) // 1000,
-                    "url": a.get("annUrl", "")})
+    # The feed answers {"data": {"list": [...], "cursor": "..."}} now, not a bare list, and its
+    # items carry createdTime where older responses carried cTime. Page one is almost all
+    # copy-trading posts, so the cursor is followed until a page reaches past MAX_TRACK_H, the
+    # point after which an event is pruned anyway, instead of reading page one and giving up.
+    base = ("https://api.bitget.com/api/v2/public/annoucements"
+            "?language=en_US&annType=coin_listings")
+    cutoff = time.time() - MAX_TRACK_H * 3600
+    out, cursor, pages = [], None, 0
+    while pages < BITGET_MAX_PAGES:
+        j = get_json(base + ("&cursor=%s" % cursor if cursor else ""))
+        d = j.get("data") or []
+        items = d.get("list") if isinstance(d, dict) else d
+        if not items:
+            break
+        pages += 1
+        oldest = None
+        for a in items:
+            if not isinstance(a, dict):
+                continue
+            raw = a.get("cTime") or a.get("createdTime")
+            if not raw:
+                continue
+            ts = int(raw) // 1000
+            oldest = ts if oldest is None else min(oldest, ts)
+            sub = (a.get("annSubType") or "").lower()
+            title = a.get("annTitle", "")
+            if "copy" in sub or "copy trade" in title.lower():
+                continue
+            out.append({"venue": "bitget", "id": "bitget:" + str(a["annId"]),
+                        "title": title, "ts": ts, "url": a.get("annUrl", "")})
+        if oldest is not None and oldest < cutoff:
+            break
+        nxt = d.get("cursor") if isinstance(d, dict) else None
+        if not nxt or nxt == cursor:
+            break
+        cursor = nxt
     return out
 
 
