@@ -487,6 +487,66 @@ BOOKS = {"okx": book_okx, "binance": book_binance, "kucoin": book_kucoin,
 
 # ---------------------------------------------------------------------- core
 
+# ------------------------------------------------------------------ identity
+# A ticker is not an asset: the same string can name different coins on different venues, so a
+# listing measured across venues has to be matched by contract address, not by ticker. Only the
+# venues whose public API publishes an address are asked; a venue that publishes none is simply
+# absent, and a window whose two ends cannot be matched stays unknown.
+
+def kucoin_chains(coin):
+    j = get_json("https://api.kucoin.com/api/v3/currencies/%s" % coin)
+    d = (j or {}).get("data") or {}
+    out = []
+    for c in d.get("chains") or []:
+        addr = (c.get("contractAddress") or "").strip()
+        if addr:
+            out.append({"chain": c.get("chainName"), "chainId": c.get("chainId"),
+                        "contract": addr})
+    if not out:
+        addr = (d.get("contractAddress") or "").strip()
+        if addr:
+            out.append({"chain": None, "chainId": None, "contract": addr})
+    return out
+
+
+IDENTITY = {"kucoin": kucoin_chains}
+IDENTITY_REFRESH_H = 6
+IDENTITY_PER_POLL = 8
+
+
+def refresh_identity(state, per_poll=IDENTITY_PER_POLL):
+    """Record, per tracked coin and per venue, the contract address that venue publishes.
+
+    Written into events.json as ev["identity"][venue] = {"chains": [...], "checked": iso,
+    "source": venue}. Filled for a new coin once, re-checked every IDENTITY_REFRESH_H hours
+    while the coin is watched, and capped per poll so one busy poll cannot flood a venue's API.
+    A venue that answers without an address is stored with empty chains: that is the answer,
+    not a failure, and it keeps the lookup from repeating every ten minutes.
+    """
+    now = utcnow()
+    done = 0
+    for tk, ev in sorted((state.get("events") or {}).items()):
+        if ev.get("status") == "closed":
+            continue
+        ident = ev.setdefault("identity", {})
+        for venue, fn in IDENTITY.items():
+            have = ident.get(venue) or {}
+            if have and now.timestamp() - _epoch_from_iso(have.get("checked")) < IDENTITY_REFRESH_H * 3600:
+                continue
+            if done >= per_poll:
+                return done
+            try:
+                chains = fn(tk)
+            except Exception as e:  # noqa: BLE001
+                note_gap("identity:" + venue, e)
+                ident[venue] = {"chains": have.get("chains") or [], "checked": iso(now),
+                                "source": venue, "error": str(e)[:200]}
+            else:
+                ident[venue] = {"chains": chains, "checked": iso(now), "source": venue}
+            done += 1
+    return done
+
+
 def refresh_pairs(state, gaps_on_error=True):
     for venue, fn in PAIRS.items():
         try:
@@ -737,6 +797,7 @@ def main():
             made = new_events_from_announcements(state)
             made += new_events_from_diffs(state, prev_digest)
             state["pairs_digest"] = {v: sorted(state["pairs"].get(v, {})) for v in DIFF_ONLY}
+            refresh_identity(state)
             last_poll = loop_t0
             for tk, venue, title in made:
                 print("NEW %s via %s: %s" % (tk, venue, title[:90]), flush=True)
