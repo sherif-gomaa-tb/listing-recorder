@@ -103,6 +103,13 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "BONK3L"
   },
@@ -174,6 +181,19 @@
     "kucoin": "2026-12-24T08:09:01Z",
     "mexc": "2026-12-24T08:09:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "BEP20",
+       "chainId": "bsc",
+       "contract": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2"
+      }
+     ],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "CLO"
   },
@@ -209,6 +229,13 @@
    "first_tradable": {
     "mexc": "2026-12-24T07:39:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "CRWDON"
   },
@@ -232,6 +259,19 @@
     "kucoin": "2026-12-23T07:58:36Z",
     "mexc": "2026-12-23T07:58:36Z",
     "upbit": "2026-12-23T07:58:36Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "ERC20",
+       "chainId": "eth",
+       "contract": "0x84ca8bc7997272c7cfb4d0cd3d55cd942b3c9419"
+      }
+     ],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "DIA"
@@ -370,6 +410,13 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "GENIUS3L"
   },
@@ -410,6 +457,13 @@
    "first_seen": "2026-12-24T08:09:01Z",
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "GRAM5L"
@@ -552,6 +606,13 @@
     "gate": "2026-12-24T07:39:01Z",
     "mexc": "2026-12-24T07:39:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "KOON"
   },
@@ -569,6 +630,13 @@
    "first_seen": "2026-12-24T08:09:01Z",
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:12:02Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "KORU3L"
@@ -604,6 +672,13 @@
    "first_seen": "2026-12-24T08:09:01Z",
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "LPT3L"
@@ -657,6 +732,19 @@
    "first_tradable": {
     "kucoin": "2026-12-23T09:08:35Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "BEP20",
+       "chainId": "bsc",
+       "contract": "0x562bfe0eb9180928665cfe67c97bc410964dd014"
+      }
+     ],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "NEA"
   },
@@ -674,6 +762,13 @@
    "first_seen": "2026-12-23T09:38:35Z",
    "first_tradable": {
     "gate": "2026-12-23T09:38:35Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "PG"
@@ -693,6 +788,13 @@
    "first_tradable": {
     "gate": "2026-12-23T09:28:36Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "PGG"
   },
@@ -711,6 +813,13 @@
    "first_tradable": {
     "gate": "2026-12-23T09:28:36Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "PGON"
   },
@@ -728,6 +837,13 @@
    "first_seen": "2026-12-23T09:28:36Z",
    "first_tradable": {
     "gate": "2026-12-23T09:28:36Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "PGX"
@@ -902,6 +1018,13 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "SENT3S"
   },
@@ -936,6 +1059,13 @@
    "first_seen": "2026-12-24T03:45:31Z",
    "first_tradable": {
     "mexc": "2026-12-24T03:45:31Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:22:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "SKYNET"
@@ -989,6 +1119,7 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
+   "identity": {},
    "status": "watching",
    "ticker": "SNXX3S"
   },
