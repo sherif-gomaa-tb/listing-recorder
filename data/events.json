@@ -1558,7 +1558,13 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
-   "identity": {},
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:42:02Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "ZEC5L"
   }
