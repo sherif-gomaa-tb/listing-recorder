@@ -1119,7 +1119,13 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
-   "identity": {},
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "SNXX3S"
   },
@@ -1155,6 +1161,13 @@
    "first_tradable": {
     "mexc": "2026-12-23T03:46:48Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "SOLC"
   },
@@ -1172,6 +1185,13 @@
    "first_seen": "2026-12-24T08:09:01Z",
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "SPX3L"
@@ -1192,6 +1212,19 @@
     "gate": "2026-12-23T10:08:36Z",
     "kucoin": "2026-12-23T10:08:36Z",
     "mexc": "2026-12-23T10:08:36Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "SOL",
+       "chainId": "sol",
+       "contract": "STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs"
+      }
+     ],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "STAR"
@@ -1221,6 +1254,13 @@
     "bitget": "2026-12-22T14:13:06Z",
     "gate": "2026-12-22T14:03:06Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "STRATO"
   },
@@ -1238,6 +1278,13 @@
    "first_seen": "2026-12-24T08:09:01Z",
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
    },
    "status": "watching",
    "ticker": "STRK3S"
@@ -1396,6 +1443,13 @@
     "gate": "2026-12-24T07:39:01Z",
     "mexc": "2026-12-24T07:39:01Z"
    },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "VON"
   },
@@ -1463,6 +1517,13 @@
    ],
    "first_seen": "2026-12-22T22:37:33Z",
    "first_tradable": {},
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-28T13:32:03Z",
+     "source": "kucoin"
+    }
+   },
    "status": "watching",
    "ticker": "WTIC"
   },
@@ -1497,6 +1558,7 @@
    "first_tradable": {
     "gate": "2026-12-24T08:09:01Z"
    },
+   "identity": {},
    "status": "watching",
    "ticker": "ZEC5L"
   }
