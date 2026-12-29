@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 23
+  "new_pair": 24
  },
  "events": {
   "ADA5L": {
@@ -196,6 +196,32 @@
    },
    "status": "watching",
    "ticker": "CLO"
+  },
+  "COIN": {
+   "ann_ts": 1798536818,
+   "anns": [
+    {
+     "id": "pair_new:COIN",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798536818,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-29T09:33:38Z",
+   "first_tradable": {
+    "gate": "2026-12-29T09:33:38Z",
+    "htx": "2026-12-29T09:33:39Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-29T09:33:38Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "COIN"
   },
   "CRV3L": {
    "ann_ts": 1797410078,
@@ -2410,6 +2436,7 @@
    "COAI3L",
    "COAI3S",
    "CODEX",
+   "COIN",
    "COMMON",
    "COMP",
    "COOKIE",
