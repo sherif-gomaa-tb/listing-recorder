@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 24
+  "new_pair": 27
  },
  "events": {
   "ADA5L": {
@@ -222,6 +222,90 @@
    },
    "status": "watching",
    "ticker": "COIN"
+  },
+  "COING": {
+   "ann_ts": 1798537419,
+   "anns": [
+    {
+     "id": "pair_new:COING",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798537419,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-29T09:43:39Z",
+   "first_tradable": {
+    "gate": "2026-12-29T09:43:39Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-29T09:43:39Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "COING"
+  },
+  "COINON": {
+   "ann_ts": 1798537419,
+   "anns": [
+    {
+     "id": "pair_new:COINON",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798537419,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-29T09:43:39Z",
+   "first_tradable": {
+    "gate": "2026-12-29T09:43:39Z",
+    "mexc": "2026-12-29T09:43:39Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-29T09:43:39Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "COINON"
+  },
+  "COINX": {
+   "ann_ts": 1798537419,
+   "anns": [
+    {
+     "id": "pair_new:COINX",
+     "kind": "new_pair",
+     "title": "new spot pair on gate",
+     "ts": 1798537419,
+     "venue": "gate"
+    }
+   ],
+   "first_seen": "2026-12-29T09:43:39Z",
+   "first_tradable": {
+    "gate": "2026-12-29T09:43:39Z",
+    "kucoin": "2026-12-29T09:43:39Z",
+    "mexc": "2026-12-29T09:43:39Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "SOL",
+       "chainId": "sol",
+       "contract": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
+      }
+     ],
+     "checked": "2026-12-29T09:43:39Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "COINX"
   },
   "CRV3L": {
    "ann_ts": 1797410078,
@@ -2437,6 +2521,9 @@
    "COAI3S",
    "CODEX",
    "COIN",
+   "COING",
+   "COINON",
+   "COINX",
    "COMMON",
    "COMP",
    "COOKIE",
