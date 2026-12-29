@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 62,
   "new_market": 0,
-  "new_pair": 22
+  "new_pair": 23
  },
  "events": {
   "ADA5L": {
@@ -501,6 +501,42 @@
    },
    "status": "closed",
    "ticker": "HODL"
+  },
+  "ICNT": {
+   "ann_ts": 1798525917,
+   "anns": [
+    {
+     "id": "pair_new:ICNT",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798525917,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-29T06:31:57Z",
+   "first_tradable": {
+    "bitget": "2026-12-29T06:31:57Z",
+    "coinbase": "2026-12-29T06:31:57Z",
+    "gate": "2026-12-29T06:31:57Z",
+    "kucoin": "2026-12-29T06:31:57Z",
+    "mexc": "2026-12-29T06:31:57Z",
+    "upbit": "2026-12-29T06:31:57Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [
+      {
+       "chain": "Base",
+       "chainId": "base",
+       "contract": "0xe0cd4cacddcbf4f36e845407ce53e87717b6601d"
+      }
+     ],
+     "checked": "2026-12-29T06:31:57Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "ICNT"
   },
   "ICP3L": {
    "ann_ts": 1797410078,
@@ -4417,6 +4453,7 @@
    "IAUON",
    "IBMON",
    "IBVM",
+   "ICNT",
    "ICP",
    "ID",
    "IDOL",
