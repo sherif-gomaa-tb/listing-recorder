@@ -1298,7 +1298,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T08:10:38Z",
+     "checked": "2026-12-30T14:12:25Z",
      "source": "kucoin"
     }
    },
@@ -1365,7 +1365,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T08:10:38Z",
+     "checked": "2026-12-30T14:12:25Z",
      "source": "kucoin"
     }
    },
@@ -1458,7 +1458,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T08:10:38Z",
+     "checked": "2026-12-30T14:12:25Z",
      "source": "kucoin"
     }
    },
@@ -1622,7 +1622,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T08:10:38Z",
+     "checked": "2026-12-30T14:12:25Z",
      "source": "kucoin"
     }
    },
@@ -1737,7 +1737,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T08:10:38Z",
+     "checked": "2026-12-30T14:12:25Z",
      "source": "kucoin"
     }
    },
@@ -4186,7 +4186,6 @@
    "AR",
    "ARB",
    "ARCS",
-   "ARCSOL",
    "AREA",
    "ARG",
    "ARGUS",
