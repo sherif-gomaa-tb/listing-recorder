@@ -216,7 +216,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T03:38:24Z",
+     "checked": "2026-12-30T09:40:38Z",
      "source": "kucoin"
     }
    },
@@ -946,7 +946,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "PG"
   },
   "PGG": {
