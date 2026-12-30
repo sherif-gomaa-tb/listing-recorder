@@ -971,7 +971,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "PGG"
   },
   "PGON": {
@@ -996,7 +996,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "PGON"
   },
   "PGX": {
@@ -1021,7 +1021,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "PGX"
   },
   "PHELIX": {
