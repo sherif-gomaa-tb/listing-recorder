@@ -383,7 +383,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "DIA"
   },
   "ETH5L": {
@@ -822,7 +822,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -942,7 +942,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -967,7 +967,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -992,7 +992,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -1017,7 +1017,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -1197,7 +1197,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
@@ -1239,7 +1239,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-30T01:58:23Z",
+     "checked": "2026-12-30T08:00:40Z",
      "source": "kucoin"
     }
    },
