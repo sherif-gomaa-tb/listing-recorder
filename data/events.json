@@ -2,7 +2,7 @@
  "counts": {
   "new_listing": 63,
   "new_market": 0,
-  "new_pair": 27
+  "new_pair": 28
  },
  "events": {
   "ADA5L": {
@@ -594,6 +594,31 @@
    },
    "status": "closed",
    "ticker": "H3L"
+  },
+  "HKT": {
+   "ann_ts": 1798684383,
+   "anns": [
+    {
+     "id": "pair_new:HKT",
+     "kind": "new_pair",
+     "title": "new spot pair on mexc",
+     "ts": 1798684383,
+     "venue": "mexc"
+    }
+   ],
+   "first_seen": "2026-12-31T02:33:03Z",
+   "first_tradable": {
+    "mexc": "2026-12-31T02:33:03Z"
+   },
+   "identity": {
+    "kucoin": {
+     "chains": [],
+     "checked": "2026-12-31T02:33:03Z",
+     "source": "kucoin"
+    }
+   },
+   "status": "watching",
+   "ticker": "HKT"
   },
   "HODL": {
    "ann_ts": 1797320321,
@@ -4573,6 +4598,7 @@
    "HIMSON",
    "HINT",
    "HIVE",
+   "HKT",
    "HMM",
    "HMND",
    "HMSTR",
