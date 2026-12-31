@@ -932,7 +932,9 @@
     }
    ],
    "first_seen": "2026-12-30T05:58:22Z",
-   "first_tradable": {},
+   "first_tradable": {
+    "kucoin": "2026-12-31T09:03:47Z"
+   },
    "identity": {
     "kucoin": {
      "chains": [
