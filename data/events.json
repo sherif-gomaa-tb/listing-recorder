@@ -346,7 +346,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "CRWDON"
   },
   "DIA": {
@@ -784,7 +784,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "KOON"
   },
   "KORU3L": {
@@ -1676,7 +1676,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "VON"
   },
   "VVV": {
