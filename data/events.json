@@ -110,7 +110,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "BONK3L"
   },
   "BROK": {
@@ -194,7 +194,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "CLO"
   },
   "COIN": {
@@ -527,7 +527,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "GENIUS3L"
   },
   "GNOT": {
@@ -575,7 +575,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "GRAM5L"
   },
   "H3L": {
@@ -809,7 +809,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "KORU3L"
   },
   "LAB3L": {
@@ -851,7 +851,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "LPT3L"
   },
   "MON": {
@@ -1251,7 +1251,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "SENT3S"
   },
   "SKYAI3S": {
@@ -1352,7 +1352,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "SNXX3S"
   },
   "SOL5L": {
@@ -1419,7 +1419,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "SPX3L"
   },
   "STAR": {
@@ -1512,7 +1512,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "STRK3S"
   },
   "STRN": {
@@ -1791,7 +1791,7 @@
      "source": "kucoin"
     }
    },
-   "status": "watching",
+   "status": "closed",
    "ticker": "ZEC5L"
   }
  },
