@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-31T06:43:30Z",
+ "updated": "2026-12-31T12:53:56Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
-   "rows": 8,
-   "measurable": 8,
+   "rows": 9,
+   "measurable": 9,
    "tickers_measurable": [
     "GEN",
     "NEA",
+    "OCN",
     "PHELIX",
     "POWER",
     "PREDICT",
@@ -43,7 +44,7 @@
    ]
   }
  },
- "total_measurable": 20,
+ "total_measurable": 21,
  "windows": [
   {
    "ticker": "MON",
@@ -223,6 +224,15 @@
    "ann_ts": "2026-12-23T03:55:00Z",
    "first_trade": "2026-12-23T09:00:00Z",
    "window_min": 305.0,
+   "measurable": true
+  },
+  {
+   "ticker": "OCN",
+   "venue": "kucoin",
+   "symbol": "OCN-USDT",
+   "ann_ts": "2026-12-30T05:49:00Z",
+   "first_trade": "2026-12-31T09:00:00Z",
+   "window_min": 1631.0,
    "measurable": true
   }
  ]
