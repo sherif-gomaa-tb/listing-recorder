@@ -216,7 +216,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -241,7 +241,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -267,7 +267,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -300,7 +300,7 @@
        "contract": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
       }
      ],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -613,7 +613,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -666,7 +666,7 @@
        "contract": "0xe0cd4cacddcbf4f36e845407ce53e87717b6601d"
       }
      ],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -944,7 +944,7 @@
        "contract": "0x9f9430b447901a1b031ba8a06a6a43fed5610f82"
       }
      ],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -1224,7 +1224,7 @@
    "identity": {
     "kucoin": {
      "chains": [],
-     "checked": "2026-12-31T19:45:33Z",
+     "checked": "2027-01-01T06:30:33Z",
      "source": "kucoin"
     }
    },
@@ -2240,7 +2240,6 @@
    "ACS",
    "ACT",
    "ACU",
-   "ACX",
    "ADA",
    "ADA3L",
    "ADA3S",
