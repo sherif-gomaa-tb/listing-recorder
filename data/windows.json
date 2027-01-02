@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T01:34:29Z",
+ "updated": "2027-01-02T11:42:22Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
-   "rows": 9,
-   "measurable": 9,
+   "rows": 8,
+   "measurable": 8,
    "tickers_measurable": [
     "GEN",
     "NEA",
@@ -12,7 +12,6 @@
     "PHELIX",
     "POWER",
     "PREDICT",
-    "PWT",
     "STRN",
     "TAKE"
    ]
@@ -32,17 +31,16 @@
    "tickers_measurable": []
   },
   "htx": {
-   "rows": 7,
-   "measurable": 7,
+   "rows": 5,
+   "measurable": 5,
    "tickers_measurable": [
     "GNOT",
-    "KMNO",
     "PHELIX",
     "PREDICT"
    ]
   }
  },
- "total_measurable": 20,
+ "total_measurable": 17,
  "windows": [
   {
    "ticker": "STRN",
@@ -78,24 +76,6 @@
    "ann_ts": "2026-12-22T12:00:30Z",
    "first_trade": "2026-12-22T19:21:00Z",
    "window_min": 440.5,
-   "measurable": true
-  },
-  {
-   "ticker": "KMNO",
-   "venue": "htx",
-   "symbol": "kmnousdt",
-   "ann_ts": "2026-12-03T07:29:55Z",
-   "first_trade": "2026-12-03T10:00:00Z",
-   "window_min": 150.1,
-   "measurable": true
-  },
-  {
-   "ticker": "KMNO",
-   "venue": "htx",
-   "symbol": "kmnousdt",
-   "ann_ts": "2026-12-03T07:50:26Z",
-   "first_trade": "2026-12-03T10:00:00Z",
-   "window_min": 129.6,
    "measurable": true
   },
   {
@@ -141,15 +121,6 @@
    "ann_ts": "2026-12-13T09:08:16Z",
    "first_trade": "2026-12-14T08:00:00Z",
    "window_min": 1371.7,
-   "measurable": true
-  },
-  {
-   "ticker": "PWT",
-   "venue": "kucoin",
-   "symbol": "PWT-USDT",
-   "ann_ts": "2026-12-03T02:57:00Z",
-   "first_trade": "2026-12-03T09:00:00Z",
-   "window_min": 363.0,
    "measurable": true
   },
   {
@@ -220,8 +191,8 @@
    "venue": "kucoin",
    "symbol": "OCN-USDT",
    "ann_ts": "2026-12-30T05:49:00Z",
-   "first_trade": "2027-01-01T00:34:00Z",
-   "window_min": 2565.0,
+   "first_trade": "2027-01-01T10:43:00Z",
+   "window_min": 3174.0,
    "measurable": true
   }
  ]
