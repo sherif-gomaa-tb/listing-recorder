@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:20:41Z",
+ "updated": "2027-01-02T01:34:29Z",
  "rule": "window = first trade on the announcing venue minus that venue's announcement time; measurable when longer than 5 minutes; kraken excluded (it announces at trading time)",
  "counts": {
   "kucoin": {
@@ -220,8 +220,8 @@
    "venue": "kucoin",
    "symbol": "OCN-USDT",
    "ann_ts": "2026-12-30T05:49:00Z",
-   "first_trade": "2026-12-31T11:21:00Z",
-   "window_min": 1772.0,
+   "first_trade": "2027-01-01T00:34:00Z",
+   "window_min": 2565.0,
    "measurable": true
   }
  ]
